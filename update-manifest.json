@@ -1,0 +1,18 @@
+{
+  "version": "8.5.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.5.0/gemma-studio-v8.5.0.zip",
+  "asset_name": "gemma-studio-v8.5.0.zip",
+  "size_bytes": 482109,
+  "file_count": 78,
+  "sha256": "db5a34de673db49ef3d04083667db3b30d31928aa9407aeca44365881bdffeea",
+  "published_at": "2026-12-19",
+  "notes": "Gemma Suite v8.5.0 & Gemma Bench v4.2.0: fixes hardware_advisor.py install copy (Verify Hardware, Overnight Check, Fix Auto-Sleep, Open Power Settings), adds folder-agnostic Get Gemma Bench downloader button, Copy Diagnostics & /api/system/diagnostics, .prev updater rollback, Bench read-only update check, smoke_check.py, build_release.py, and external update-manifest.json.",
+  "bench": {
+    "version": "4.2.0",
+    "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.5.0/gemma-bench-v4.2.0.zip",
+    "asset_name": "gemma-bench-v4.2.0.zip",
+    "size_bytes": 86419,
+    "file_count": 21,
+    "sha256": "caf01261064df39de2c47ac9d28fb8e0ead273a4ef90a34b73a035e44e3d625e"
+  }
+}
