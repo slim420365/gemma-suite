@@ -1,40 +1,42 @@
-# Gemma Suite v8.4.2
+# Gemma Suite v8.5.0
 
-Gemma Suite v8.4.2 — Gemma Studio v8.4.2 desktop AI workstation, Gemma Bench v4.1.1 portable diagnostics, and GemmaTurbo OS (standalone ARM Linux AI OS & plug-in desktop accelerator).
+Gemma Suite v8.5.0 — Gemma Studio v8.5.0 desktop AI workstation, Gemma Bench v4.2.0 portable diagnostics, and GemmaTurbo OS v2.5.1 (standalone ARM Linux AI OS & plug-in desktop accelerator).
 
 ## Project Overview
 
-Gemma Suite v8.4.2 brings together three core components:
+Gemma Suite v8.5.0 brings together three core components:
 
-- **Gemma Studio v8.4.2** — Desktop AI workstation
-- **Gemma Bench v4.1.1** — Portable diagnostics
-- **GemmaTurbo OS** — Standalone bare-metal ARM Linux AI operating system & plug-in accelerator for any existing computer running Gemma Studio
+- **Gemma Studio v8.5.0** — Desktop AI workstation
+- **Gemma Bench v4.2.0** — Portable diagnostics
+- **GemmaTurbo OS v2.5.1** — Standalone bare-metal ARM Linux AI operating system & plug-in accelerator for any existing computer running Gemma Studio (companion repo: [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os))
 
-## Current Release: `v8.4.2`
+## Current Release: [`v8.5.0`](https://github.com/slim420365/gemma-suite/releases)
 
-- **Gemma Studio v8.4.2**
-  - File: `gemma-studio-v8.4.2.zip`
-  - Size: 471,123 bytes
-  - SHA-256: `7e06ab673370c9d3a420dbe3bea9eb2f3a7c4e4199397cc71baa84955b51d819`
-- **Gemma Bench v4.1.1**
-  - File: `gemma-bench-v4.1.1.zip`
-  - Size: 85,375 bytes
-  - SHA-256: `acd257836c8fffe7cd43dd9c0932d694dfdf781226a0040d95fdd45699a23fe2`
+- **Gemma Studio v8.5.0**
+  - File: `gemma-studio-v8.5.0.zip`
+  - SHA-256: `db5a34de673db49ef3d04083667db3b30d31928aa9407aeca44365881bdffeea`
+- **Gemma Bench v4.2.0**
+  - File: `gemma-bench-v4.2.0.zip`
+  - SHA-256: `caf01261064df39de2c47ac9d28fb8e0ead273a4ef90a34b73a035e44e3d625e`
+- **GemmaTurbo OS v2.5.1**
+  - Companion repo: [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os)
+- **Update Manifests**
+  - Stable channel: `update-manifest.json`
+  - Beta channel: `update-manifest-beta.json`
 
-## What's New in v8.4.2 / Bench v4.1.1
+## What's New in v8.5.0 / Bench v4.2.0
 
-- Wayland updater & Quick-Ask window-chrome fix
-- Blank updater feed URL auto-migration
-- Google Docs export & Drive credentials fixes
-- Studio `openSettingsBtn` fix
-- Bench ADB probe & double-wrapped `api()` fixes
-- Added top-level `VERSION` file
+- Gemma Studio v8.5.0 with header Quick-Link chips (**Open Deck** / **Open Bench**)
+- Gemma Bench v4.2.0
+- Updated Owners Manual, Setup & GemmaTurbo OS Guide, and Release Notes PDFs
+- Updated `update-manifest.json` and `update-manifest-beta.json`
+- Companion GemmaTurbo OS v2.5.1 at [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os)
 
 ## GemmaTurbo OS
 
-GemmaTurbo OS is both its own standalone bare-metal ARM Linux AI operating system and a plug-in accelerator for any existing computer running Gemma Studio.
+GemmaTurbo OS v2.5.1 is both its own standalone bare-metal ARM Linux AI operating system and a plug-in accelerator for any existing computer running Gemma Studio. See the companion repo: [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os).
 
-- **Option 1 — Download a Pre-Built Image (Easiest):** Grab the `gemmaturbo-os-<device>-vX.Y.Z.img.xz` file from Releases (when available) and flash it to a spare microSD card in 3 clicks using balenaEtcher.
+- **Option 1 — Download a Pre-Built Image (Easiest):** Grab the `gemmaturbo-os-<device>-vX.Y.Z.img.xz` file from Releases in [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os) (when available) and flash it to a spare microSD card in 3 clicks using balenaEtcher.
 - **Option 2 — Build Your Own:** Follow the companion Setup & GemmaTurbo OS Guide PDF using `pmbootstrap` for any supported ARM phone, tablet, or handheld.
 
 > **Note:** microSD dual-boot is recommended for most users (keeps Android untouched and delivers the same live tokens/sec once a model is loaded into RAM), while direct internal flashing is also supported if you want to turn an old Android phone or tablet into a dedicated AI accelerator for your main computer (improves boot and cold model load times, not end generation speed).
