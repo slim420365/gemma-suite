@@ -1,20 +1,20 @@
-# Gemma Suite v8.8.1
+# Gemma Suite v8.8.6
 
-Gemma Suite v8.8.1 — Gemma Studio v8.8.6 desktop AI workstation, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.5.1 (standalone ARM Linux AI OS & plug-in desktop accelerator).
+Gemma Suite v8.8.6 — Gemma Studio v8.8.6 desktop AI workstation, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.5.1 (standalone ARM Linux AI OS & plug-in desktop accelerator).
 
 ## Project Overview
 
-Gemma Suite v8.8.1 brings together three core components:
+Gemma Suite v8.8.6 brings together three core components:
 
 - **Gemma Studio v8.8.6** — Desktop AI workstation
 - **Gemma Bench v4.2.2** — Portable diagnostics
 - **GemmaTurbo OS v2.5.1** — Standalone bare-metal ARM Linux AI operating system & plug-in accelerator for any existing computer running Gemma Studio (companion repo: [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os))
 
-## Current Release: [`v8.8.1`](https://github.com/slim420365/gemma-suite/releases)
+## Current Release: [`v8.8.6`](https://github.com/slim420365/gemma-suite/releases)
 
 - **Gemma Studio v8.8.6**
   - File: `gemma-studio-v8.8.6.zip`
-  - SHA-256: `db5a34de673db49ef3d04083667db3b30d31928aa9407aeca44365881bdffeea`
+  - SHA-256: `763dbd9c7bdcfcd584691fd81609e9f6b2eabc19dbfdec5063f523a27a9638f3`
 - **Gemma Bench v4.2.2**
   - File: `gemma-bench-v4.2.2.zip`
   - SHA-256: `caf01261064df39de2c47ac9d28fb8e0ead273a4ef90a34b73a035e44e3d625e`
@@ -24,7 +24,7 @@ Gemma Suite v8.8.1 brings together three core components:
   - Stable channel: `update-manifest.json`
   - Beta channel: `update-manifest-beta.json`
 
-## What's New in v8.8.1 / Bench v4.2.2
+## What's New in v8.8.6 / Bench v4.2.2
 
 - Gemma Studio v8.8.6 with header Quick-Link chips (**Open Deck** / **Open Bench**)
 - Gemma Bench v4.2.2
