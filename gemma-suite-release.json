@@ -1,13 +1,13 @@
 {
   "schema": "gemma-suite-release/1.0",
-  "release_tag": "v8.8.5",
+  "release_tag": "v8.8.6",
   "min_protocol": "1.0",
   "components": {
     "studio": {
-      "version": "8.8.5",
-      "asset_name": "gemma-studio-v8.8.5.zip",
-      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.8.5/gemma-studio-v8.8.5.zip",
-      "sha256": "40345cfbd896a722ba2e22226fa17930c4c14daee4338e7238e804c1e5e1d069"
+      "version": "8.8.6",
+      "asset_name": "gemma-studio-v8.8.6.zip",
+      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.8.6/gemma-studio-v8.8.6.zip",
+      "sha256": "763dbd9c7bdcfcd584691fd81609e9f6b2eabc19dbfdec5063f523a27a9638f3"
     },
     "bench": {
       "version": "4.2.2",
