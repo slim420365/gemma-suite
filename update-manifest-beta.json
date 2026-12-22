@@ -1,27 +1,8 @@
 {
-  "version": "8.7.2",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.7.2/gemma-studio-v8.7.2.zip",
-  "asset_name": "gemma-studio-v8.7.2.zip",
-  "size_bytes": 506156,
-  "file_count": 92,
-  "sha256": "e5e1c387265eae81462f9262523592550d3666ace30dba409360fb34c8279ad3",
-  "published_at": "2026-12-19",
-  "notes": "Gemma Studio v8.7.2: Added live Cloud Gemini model refresh button (POST /api/gemini/models/refresh) that queries Google AI Studio /v1beta/models, filters out legacy/non-chat models, and caches active models locally.",
-  "bench": {
-    "version": "4.2.0",
-    "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.5.0/gemma-bench-v4.2.0.zip",
-    "asset_name": "gemma-bench-v4.2.0.zip",
-    "size_bytes": 86419,
-    "file_count": 21,
-    "sha256": "caf01261064df39de2c47ac9d28fb8e0ead273a4ef90a34b73a035e44e3d625e"
-  },
-  "channel": "beta",
-  "prerelease": true,
-  "gemmaturbo_os": {
-    "version": "2.5.1",
-    "asset_name": "gemmaturbo-os-v2.5.1-thor.zip",
-    "sha256": "fefc9b3a99ad8fc4c5dd6488367437c5e5155d9012af35fddfadeefa381b0ef6",
-    "overlay_asset": "gemma-node-overlay-v8.5.0.tar.gz",
-    "overlay_sha256": "8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb"
-  }
+  "version": "8.8.0",
+  "tag": "v8.8.0",
+  "asset_name": "gemma-studio-v8.8.0.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v8.8.0/gemma-studio-v8.8.0.zip",
+  "sha256": "a3ca1a11dab844fd88f80860c9ad110973c279c8c28df245ce044c8b237e576d",
+  "notes": "Gemma Suite v8.8.0"
 }
