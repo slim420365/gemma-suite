@@ -1,19 +1,19 @@
 # Gemma Suite v9.4.0
 
-Gemma Suite v9.4.0 — Gemma Studio v9.5.6 desktop AI workstation, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.5.1 (standalone ARM Linux AI OS & plug-in desktop accelerator).
+Gemma Suite v9.4.0 — Gemma Studio v9.5.7 desktop AI workstation, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.5.1 (standalone ARM Linux AI OS & plug-in desktop accelerator).
 
 ## Project Overview
 
 Gemma Suite v9.4.0 brings together three core components:
 
-- **Gemma Studio v9.5.6** — Desktop AI workstation
+- **Gemma Studio v9.5.7** — Desktop AI workstation
 - **Gemma Bench v4.2.2** — Portable diagnostics
 - **GemmaTurbo OS v2.5.1** — Standalone bare-metal ARM Linux AI operating system & plug-in accelerator for any existing computer running Gemma Studio (companion repo: [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os))
 
 ## Current Release: [`v9.4.0`](https://github.com/slim420365/gemma-suite/releases)
 
-- **Gemma Studio v9.5.6**
-  - File: `gemma-studio-v9.5.6.zip`
+- **Gemma Studio v9.5.7**
+  - File: `gemma-studio-v9.5.7.zip`
   - SHA-256: `600b6b7fe184bffe3d93cdc93dbf7860915e767ec23093d830d5fdc6f2db272e`
 - **Gemma Bench v4.2.2**
   - File: `gemma-bench-v4.2.2.zip`
@@ -28,7 +28,7 @@ Gemma Suite v9.4.0 brings together three core components:
 - **v9.4.0 Top-level Devices & Bench Hub**, **Cross-OS Connection Doctor** (Linux, macOS, Windows, Termux/Android), and the `/static/` script prefix fix in `index.html`
 - **v9.4.0 Ollama Auto-Start & Keep-Alive Watchdog** plus Section 2 Devices/Ventoy/Bench fixes (Scan USB/LAN banner, Pair Kit fetch download, Import Bench local picker, live Ventoy USB status pill, modal Diff/Customer Summary, 3-choice Add Node + :8790 ping)
 - **v9.4.0 Encrypted Multi-Device Account & Profile Sync** (`profile_vault.enc`, 6-digit LAN clone code, selective sync, conflict prompts, and Setup Wizard Step 1 hook)
-- Gemma Studio v9.5.6 with header Quick-Link chips (**Open Deck** / **Open Bench**)
+- Gemma Studio v9.5.7 with header Quick-Link chips (**Open Deck** / **Open Bench**)
 - Gemma Bench v4.2.2
 - Updated Owners Manual, Setup & GemmaTurbo OS Guide, and Release Notes PDFs
 - Updated `update-manifest.json`
@@ -56,5 +56,5 @@ GemmaTurbo OS v2.5.1 is both its own standalone bare-metal ARM Linux AI operatin
 | Gemma Bench | `v4.2.2` | [gemma-bench-v4.2.2.zip](https://github.com/slim420365/gemma-suite/releases/download/v8.7.2/gemma-bench-v4.2.2.zip) | `33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1` |
 | GemmaTurbo OS | `v2.5.1` | [gemmaturbo-os-v2.5.1-thor.zip](https://github.com/slim420365/gemmaturbo-os/releases/download/v2.5.1/gemmaturbo-os-v2.5.1-thor.zip) | `fefc9b3a99ad8fc4c5dd6488367437c5e5155d9012af35fddfadeefa381b0ef6` |
 | Node Overlay | `v8.5.0` | [gemma-node-overlay-v8.5.0.tar.gz](https://github.com/slim420365/gemmaturbo-os/releases/download/v2.5.1/gemma-node-overlay-v8.5.0.tar.gz) | `8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb` |
-| Gemma Studio | `v9.5.6` | [gemma-studio-v9.5.6.zip](https://github.com/slim420365/gemma-suite/releases/download/v9.5.6/gemma-studio-v9.5.6.zip) | `4e3c8e72c463d8e640b032a1074fdaf133b950480bf4cdb77e3d657c46509d6f` |
+| Gemma Studio | `v9.5.7` | [gemma-studio-v9.5.7.zip](https://github.com/slim420365/gemma-suite/releases/download/v9.5.7/gemma-studio-v9.5.7.zip) | `a7bf1a7b97e6f73c6272f4adda3a0f5ab8ad7f8cd193ff8ac5b42f48ebe8968b` |
 <!-- AUTO-CHECKSUMS:END -->
