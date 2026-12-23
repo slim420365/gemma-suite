@@ -17,7 +17,7 @@ Gemma Suite v9.1.1 brings together three core components:
   - SHA-256: `de9cabe6594989fa627d63af1ea66df0c092cdd765eeb0fa7ec832b27c17f20f`
 - **Gemma Bench v4.2.2**
   - File: `gemma-bench-v4.2.2.zip`
-  - SHA-256: `caf01261064df39de2c47ac9d28fb8e0ead273a4ef90a34b73a035e44e3d625e`
+  - SHA-256: `33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1`
 - **GemmaTurbo OS v2.5.1**
   - Companion repo: [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os)
 - **Update Manifest**
