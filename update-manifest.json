@@ -1,8 +1,8 @@
 {
-  "version": "9.6.6",
-  "tag": "v9.6.6",
-  "asset_name": "gemma-studio-v9.6.6.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.6/gemma-studio-v9.6.6.zip",
-  "sha256": "cd25111d53f125cd86826e51d57929ce8ba06c7da535e78cc95bbfee59981bc0",
-  "notes": "Gemma Suite v9.6.6"
+  "version": "9.6.7",
+  "tag": "v9.6.7",
+  "asset_name": "gemma-studio-v9.6.7.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.7/gemma-studio-v9.6.7.zip",
+  "sha256": "007a8a70e83c84cac7e3d2574565d6dbc51e45cff171a47e621acaa468401319",
+  "notes": "Gemma Suite v9.6.7: Eliminate Polkit/sudo pop-up when starting ollama.service"
 }
