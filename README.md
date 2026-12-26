@@ -1,30 +1,30 @@
-# Gemma Suite v9.6.3
+# Gemma Suite v9.6.5
 
-Gemma Suite v9.6.3 — OS-neutral multi-device AI suite bringing together Gemma Studio v9.6.5, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.6.0-arm64 (OS-neutral ARM64 companion OS profile & plug-in accelerator).
+Gemma Suite v9.6.5 — OS-neutral multi-device AI suite bringing together Gemma Studio v9.6.5, Gemma Bench v4.2.2 portable diagnostics, and GemmaTurbo OS v2.6.0-arm64 (OS-neutral ARM64 companion OS profile & plug-in accelerator).
 
 ## Project Overview
 
-Gemma Suite v9.6.3 brings together three core components:
+Gemma Suite v9.6.5 brings together three core components:
 
 - **Gemma Studio v9.6.5** — OS-neutral multi-device AI workstation
 - **Gemma Bench v4.2.2** — Portable diagnostics
 - **GemmaTurbo OS v2.6.0-arm64** — OS-neutral ARM64 companion OS profile & plug-in accelerator for any existing computer running Gemma Studio (companion repo: [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os))
 
-## Current Release: [`v9.6.3`](https://github.com/slim420365/gemma-suite/releases)
+## Current Release: [`v9.6.5`](https://github.com/slim420365/gemma-suite/releases)
 
 - **Gemma Studio v9.6.5**
   - File: `gemma-studio-v9.6.5.zip`
-  - SHA-256: `c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e`
+  - SHA-256: `9097236f22de005b10eee34765975a7f07e92eeb7c61094d161fed07c83ff693`
 - **Gemma Bench v4.2.2**
   - File: `gemma-bench-v4.2.2.zip`
   - SHA-256: `33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1`
 - **GemmaTurbo OS v2.6.0-arm64**
   - Companion repo: [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os)
 - **Release Metadata & Update Manifest**
-  - Release metadata: `gemma-suite-release.json` (synced to v9.6.3)
+  - Release metadata: `gemma-suite-release.json` (synced to v9.6.5)
   - Stable channel: `update-manifest.json`
 
-## What's New in v9.6.3
+## What's New in v9.6.5
 
 - **OS-Neutral Multi-Device AI Suite** — Unified cross-platform experience across desktop, portable, and ARM64 companion devices without legacy device-specific naming.
 - **Full-Parity Cloning** — Clones all 8 OAuth/Workspace/Drive/Mail files along with `localStorage` state for seamless multi-device parity.
@@ -32,7 +32,7 @@ Gemma Suite v9.6.3 brings together three core components:
 - **Self-Healing `config_migrator`** — Automatically migrates and repairs configuration files across upgrades.
 - **Built-In GUI Updater Old-Download Cleanup** — Automatically removes stale update downloads inside the GUI Updater.
 - **Prompt-Only Native Launch** — Launches natively with prompt-only startup.
-- **Synced `gemma-suite-release.json`** — Public release metadata and `update-manifest.json` synced to v9.6.3.
+- **Synced `gemma-suite-release.json`** — Public release metadata and `update-manifest.json` synced to v9.6.5.
 - **Companion GemmaTurbo OS v2.6.0-arm64** — OS-neutral ARM64 companion OS profile at [https://github.com/slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os).
 
 ## GemmaTurbo OS
@@ -54,8 +54,8 @@ GemmaTurbo OS v2.6.0-arm64 is an OS-neutral ARM64 companion OS profile and plug-
 | Component | Version | Asset | SHA-256 |
 | --- | --- | --- | --- |
 | Gemma Bench | v4.2.2 | `gemma-bench-v4.2.2.zip` | `33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1` |
-| Node Overlay | v8.5.0 | `gemma-node-overlay-v8.5.0.tar.gz` | `8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb` |
-| Gemma Studio | v9.6.3 | `gemma-studio-v9.6.5.zip` | `c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e` |
+| Node Overlay | v9.6.5 | `gemma-node-overlay-v9.6.5.tar.gz` | `6469952ecfa050526fcbe2a145e3a383c370c8e1ce1ef204965dfd87fb10284d` |
+| Gemma Studio | v9.6.5 | `gemma-studio-v9.6.5.zip` | `9097236f22de005b10eee34765975a7f07e92eeb7c61094d161fed07c83ff693` |
 
 ## SHA-256 Checksums
 
@@ -64,6 +64,6 @@ GemmaTurbo OS v2.6.0-arm64 is an OS-neutral ARM64 companion OS profile and plug-
 | :--- | :--- | :--- | :--- |
 | Gemma Bench | `v4.2.2` | [gemma-bench-v4.2.2.zip](https://github.com/slim420365/gemma-suite/releases/download/v8.7.2/gemma-bench-v4.2.2.zip) | `33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1` |
 | GemmaTurbo OS | `v2.6.0` | [gemmaturbo-os-v2.6.0-arm64.zip](https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemmaturbo-os-v2.6.0-arm64.zip) | `08cc34b3cfd0cbac9704e66b38feb394e24459a078de6ab1780be3efc27bc477` |
-| Node Overlay | `v8.5.0` | [gemma-node-overlay-v8.5.0.tar.gz](https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v8.5.0.tar.gz) | `8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb` |
+| Node Overlay | `v9.6.5` | [gemma-node-overlay-v9.6.5.tar.gz](https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v9.6.5.tar.gz) | `6469952ecfa050526fcbe2a145e3a383c370c8e1ce1ef204965dfd87fb10284d` |
 | Gemma Studio | `v9.6.5` | [gemma-studio-v9.6.5.zip](https://github.com/slim420365/gemma-suite/releases/download/v9.6.5/gemma-studio-v9.6.5.zip) | `9097236f22de005b10eee34765975a7f07e92eeb7c61094d161fed07c83ff693` |
 <!-- AUTO-CHECKSUMS:END -->
