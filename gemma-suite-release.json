@@ -25,10 +25,10 @@
       "sha256": "08cc34b3cfd0cbac9704e66b38feb394e24459a078de6ab1780be3efc27bc477"
     },
     "node_overlay": {
-      "version": "8.5.0",
-      "asset_name": "gemma-node-overlay-v8.5.0.tar.gz",
-      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v8.5.0.tar.gz",
-      "sha256": "8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb"
+      "version": "9.6.5",
+      "asset_name": "gemma-node-overlay-v9.6.5.tar.gz",
+      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v9.6.5.tar.gz",
+      "sha256": "6469952ecfa050526fcbe2a145e3a383c370c8e1ce1ef204965dfd87fb10284d"
     }
   }
 }
