@@ -1,9 +1,8 @@
 {
   "schema": "gemma-suite-release/1.0",
   "release_tag": "v9.6.5",
-  "suite_version": "9.6.3",
-  "studio_version": "9.6.3",
-  "released_at": "2026-12-26T02:28:46Z",
+  "suite_version": "9.6.5",
+  "studio_version": "9.6.5",
   "min_protocol": "1.0",
   "components": {
     "studio": {
