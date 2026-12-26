@@ -1,6 +1,9 @@
 {
   "schema": "gemma-suite-release/1.0",
   "release_tag": "v9.6.3",
+  "suite_version": "9.6.3",
+  "studio_version": "9.6.3",
+  "released_at": "2026-12-26T02:28:46Z",
   "min_protocol": "1.0",
   "components": {
     "studio": {
@@ -16,15 +19,15 @@
       "sha256": "33189f4d82a8f6c0615d27ae3d0df21493b9def2bd5b3ff7d58a6f83aae17bc1"
     },
     "gemmaturbo_os": {
-      "version": "2.5.1",
-      "asset_name": "gemmaturbo-os-v2.5.1-thor.zip",
-      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.5.1/gemmaturbo-os-v2.5.1-thor.zip",
-      "sha256": "fefc9b3a99ad8fc4c5dd6488367437c5e5155d9012af35fddfadeefa381b0ef6"
+      "version": "2.6.0",
+      "asset_name": "gemmaturbo-os-v2.6.0-arm64.zip",
+      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemmaturbo-os-v2.6.0-arm64.zip",
+      "sha256": "08cc34b3cfd0cbac9704e66b38feb394e24459a078de6ab1780be3efc27bc477"
     },
     "node_overlay": {
       "version": "8.5.0",
       "asset_name": "gemma-node-overlay-v8.5.0.tar.gz",
-      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.5.1/gemma-node-overlay-v8.5.0.tar.gz",
+      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v8.5.0.tar.gz",
       "sha256": "8336223ffe6569bbf08e44182889045ab8a25379763dff48ce00dba17a68b6fb"
     }
   }

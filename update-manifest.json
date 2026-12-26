@@ -1,8 +1,12 @@
 {
   "version": "9.6.3",
+  "latest_version": "9.6.3",
   "tag": "v9.6.3",
   "asset_name": "gemma-studio-v9.6.3.zip",
   "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.3/gemma-studio-v9.6.3.zip",
+  "studio_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.3/gemma-studio-v9.6.3.zip",
   "sha256": "c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e",
-  "notes": "Gemma Suite v9.6.3"
+  "studio_sha256": "c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e",
+  "released_at": "2026-12-26T02:28:46Z",
+  "notes": "Gemma Suite v9.6.3: Unified release manifest (Studio 9.6.3 + GemmaTurbo OS 2.6.0 ARM64), full-parity multi-device cloning (all 8 OAuth/Workspace/Drive/Mail files + localStorage + infinite A/B/C/D...N mesh), self-healing config migrator, built-in GUI Updater old-download cleanup, prompt-only native launch, safeJson Home Pair Bar, and refreshed v9.6.3 docs."
 }
