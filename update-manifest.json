@@ -1,8 +1,8 @@
 {
-  "version": "9.6.1",
-  "tag": "v9.6.1",
-  "asset_name": "gemma-studio-v9.6.1.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.1/gemma-studio-v9.6.1.zip",
-  "sha256": "d0d0a6c6092cc096f8a53e58845041002789085a3980f1395bc6c4bfee7826fd",
-  "notes": "Gemma Suite v9.6.1"
+  "version": "9.6.3",
+  "tag": "v9.6.3",
+  "asset_name": "gemma-studio-v9.6.3.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.3/gemma-studio-v9.6.3.zip",
+  "sha256": "c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e",
+  "notes": "Gemma Suite v9.6.3"
 }
