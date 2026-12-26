@@ -1,16 +1,16 @@
 {
   "schema": "gemma-suite-release/1.0",
-  "release_tag": "v9.6.3",
+  "release_tag": "v9.6.4",
   "suite_version": "9.6.3",
   "studio_version": "9.6.3",
   "released_at": "2026-12-26T02:28:46Z",
   "min_protocol": "1.0",
   "components": {
     "studio": {
-      "version": "9.6.3",
-      "asset_name": "gemma-studio-v9.6.3.zip",
-      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.3/gemma-studio-v9.6.3.zip",
-      "sha256": "c509f3640c0b3c61027fc69ef3745d12f716a37f064671e83c3d12f0ddcc5e4e"
+      "version": "9.6.4",
+      "asset_name": "gemma-studio-v9.6.4.zip",
+      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.6.4/gemma-studio-v9.6.4.zip",
+      "sha256": "b9931627e34ba583ebf805e84dde9e7257aa25a212022f29714aa4c49cecc24d"
     },
     "bench": {
       "version": "4.2.2",
