@@ -1,8 +1,8 @@
 {
-  "version": "9.7.0",
-  "tag": "v9.7.0",
-  "asset_name": "gemma-studio-v9.7.0.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.0/gemma-studio-v9.7.0.zip",
-  "sha256": "c0ae66203f5b2f87a946fac99de41a04bb7001cb2f9dca1c713f8067cc60e614",
-  "notes": "Gemma Suite v9.7.0: Installable PWA thin-client support for Meta Quest 3/3S Browser and iPhone/iPad Safari (manifest, root-scoped SW, icons, safe-area & 44px tap targets, /api/system/pwa-info), synced mesh-node overlay, and v9.6.7 --no-ask-password fix."
+  "version": "9.7.1",
+  "tag": "v9.7.1",
+  "asset_name": "gemma-studio-v9.7.1.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.1/gemma-studio-v9.7.1.zip",
+  "sha256": "53775fb13d64d06d1094be5deba3be7dfdb6d7618449d5c4e911c958354f133f",
+  "notes": "Gemma Suite v9.7.1: Setup Wizard Thin-Client & PWA step, direct PC-to-PC Ethernet link helper, multi-link priority/failover, smart role auto-assignment (weakest-link guard), and GemmaTurbo OS fan/CPU thermal readout & PWM guard."
 }
