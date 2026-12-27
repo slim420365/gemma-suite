@@ -1,16 +1,16 @@
 {
   "schema": "gemma-suite-release/1.0",
-  "release_tag": "v9.7.5",
-  "suite_version": "9.7.5",
-  "studio_version": "9.7.5",
-  "released_at": "2026-12-27T22:21:13Z",
+  "release_tag": "v9.7.6",
+  "suite_version": "9.7.6",
+  "studio_version": "9.7.6",
+  "released_at": "2026-12-27T22:28:10Z",
   "min_protocol": "1.0",
   "components": {
     "studio": {
-      "version": "9.7.5",
-      "asset_name": "gemma-studio-v9.7.5.zip",
-      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.5/gemma-studio-v9.7.5.zip",
-      "sha256": "626981ccbcf261af4bb2ef30ea9c7d9314258f0c53332ed41abfda670f6dfc98"
+      "version": "9.7.6",
+      "asset_name": "gemma-studio-v9.7.6.zip",
+      "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.6/gemma-studio-v9.7.6.zip",
+      "sha256": "5b20a778abe80d17be01477fe6c0ce5c8ac4ca15836dae602d86d2fa3bb37a74"
     },
     "bench": {
       "version": "4.2.2",
@@ -25,10 +25,10 @@
       "sha256": "08cc34b3cfd0cbac9704e66b38feb394e24459a078de6ab1780be3efc27bc477"
     },
     "node_overlay": {
-      "version": "9.7.5",
-      "asset_name": "gemma-node-overlay-v9.7.5.tar.gz",
-      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v9.7.5.tar.gz",
-      "sha256": "ef6fb4430ef21e3434502bbd4905c56051c07862ff4673ebf6cd1e2afc11618f"
+      "version": "9.7.6",
+      "asset_name": "gemma-node-overlay-v9.7.6.tar.gz",
+      "download_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.6.0/gemma-node-overlay-v9.7.6.tar.gz",
+      "sha256": "f1875244536e31904d15cd75fbbd29f96aebf04a80bda67b70eeea89591a0585"
     }
   }
 }
