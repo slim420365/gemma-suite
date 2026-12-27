@@ -1,8 +1,8 @@
 {
-  "version": "9.7.1",
-  "tag": "v9.7.1",
-  "asset_name": "gemma-studio-v9.7.1.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.1/gemma-studio-v9.7.1.zip",
-  "sha256": "53775fb13d64d06d1094be5deba3be7dfdb6d7618449d5c4e911c958354f133f",
-  "notes": "Gemma Suite v9.7.1: Setup Wizard Thin-Client & PWA step, direct PC-to-PC Ethernet link helper, multi-link priority/failover, smart role auto-assignment (weakest-link guard), and GemmaTurbo OS fan/CPU thermal readout & PWM guard."
+  "version": "9.7.2",
+  "tag": "v9.7.2",
+  "asset_name": "gemma-studio-v9.7.2.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.2/gemma-studio-v9.7.2.zip",
+  "sha256": "45b77b83a3cff2f79a4593b7d25362c5cdca693249ffaf618f860bd82a9de71b",
+  "notes": "Gemma Suite v9.7.2: Wake-on-LAN & closet power control, headless thermal/wattage dashboard, model-size fit predictor, and live offline QR code thin-client pairing panel."
 }
