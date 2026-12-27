@@ -1,8 +1,8 @@
 {
-  "version": "9.7.4",
-  "tag": "v9.7.4",
-  "asset_name": "gemma-studio-v9.7.4.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.4/gemma-studio-v9.7.4.zip",
-  "sha256": "2f2b8485df0228e96f92572b58a18c9ab6c62bdc0f255cf2716542e77661b8f2",
-  "notes": "Gemma Suite v9.7.4: Cross-OS parity & bug fixes (macOS node launcher, Win/macOS wired NIC detection, macOS e-waste RAM/thermal fallback, optional node auth header, stale-job TTL reaper, Win/macOS telemetry fallbacks)."
+  "version": "9.7.5",
+  "tag": "v9.7.5",
+  "asset_name": "gemma-studio-v9.7.5.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.5/gemma-studio-v9.7.5.zip",
+  "sha256": "626981ccbcf261af4bb2ef30ea9c7d9314258f0c53332ed41abfda670f6dfc98",
+  "notes": "Gemma Suite v9.7.5: Simple/Pro UI mode toggle, one-click Auto-Pick Best Model, 4 guided Add-a-Device cards, native macOS installer, cross-OS firewall/port helper, and network_links.py raw-string fix."
 }
