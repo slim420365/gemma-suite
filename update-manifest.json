@@ -1,8 +1,8 @@
 {
-  "version": "9.8.0",
-  "tag": "v9.8.0",
-  "asset_name": "gemma-studio-v9.8.0.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.8.0/gemma-studio-v9.8.0.zip",
-  "sha256": "ec463d7a7867e0c4a6ce2360f16affdb529495019248c68882e8a84612d6c21d",
-  "notes": "Gemma Suite v9.8.0 unified release: Gemma Studio v9.8.0 + Gemma Bench v4.3.0 (macOS launcher + stale version fixes) + GemmaTurbo OS v2.7.0 (full 12-file mesh-node parity, removed legacy thor_kiosk.html) + Node Overlay v9.8.0."
+  "version": "9.8.1",
+  "tag": "v9.8.1",
+  "asset_name": "gemma-studio-v9.8.1.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.8.1/gemma-studio-v9.8.1.zip",
+  "sha256": "a645ad24ba6876c5bafff5abe6338e9bd7366f6a1773975ba5d8e4ab0042e5d1",
+  "notes": "Gemma Suite v9.8.1: Simplified Basic-User + Power-User PDFs & instructions across Studio v9.8.1, Bench v4.3.0, GemmaTurbo OS v2.7.0, and Node Overlay v9.8.1."
 }
