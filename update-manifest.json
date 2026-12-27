@@ -1,8 +1,8 @@
 {
-  "version": "9.7.3",
-  "tag": "v9.7.3",
-  "asset_name": "gemma-studio-v9.7.3.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.3/gemma-studio-v9.7.3.zip",
-  "sha256": "102bf9ac948342705724f62e40c0f9ad9ce59c326e32654cd4f8a9c4e8034505",
-  "notes": "Gemma Suite v9.7.3: Split-job parallel queue, e-waste headless node bootstrap script, and live cluster topology SVG map."
+  "version": "9.7.4",
+  "tag": "v9.7.4",
+  "asset_name": "gemma-studio-v9.7.4.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.4/gemma-studio-v9.7.4.zip",
+  "sha256": "2f2b8485df0228e96f92572b58a18c9ab6c62bdc0f255cf2716542e77661b8f2",
+  "notes": "Gemma Suite v9.7.4: Cross-OS parity & bug fixes (macOS node launcher, Win/macOS wired NIC detection, macOS e-waste RAM/thermal fallback, optional node auth header, stale-job TTL reaper, Win/macOS telemetry fallbacks)."
 }
