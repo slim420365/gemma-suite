@@ -1,8 +1,8 @@
 {
-  "version": "9.7.2",
-  "tag": "v9.7.2",
-  "asset_name": "gemma-studio-v9.7.2.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.2/gemma-studio-v9.7.2.zip",
-  "sha256": "45b77b83a3cff2f79a4593b7d25362c5cdca693249ffaf618f860bd82a9de71b",
-  "notes": "Gemma Suite v9.7.2: Wake-on-LAN & closet power control, headless thermal/wattage dashboard, model-size fit predictor, and live offline QR code thin-client pairing panel."
+  "version": "9.7.3",
+  "tag": "v9.7.3",
+  "asset_name": "gemma-studio-v9.7.3.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.3/gemma-studio-v9.7.3.zip",
+  "sha256": "102bf9ac948342705724f62e40c0f9ad9ce59c326e32654cd4f8a9c4e8034505",
+  "notes": "Gemma Suite v9.7.3: Split-job parallel queue, e-waste headless node bootstrap script, and live cluster topology SVG map."
 }
