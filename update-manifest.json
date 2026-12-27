@@ -1,8 +1,8 @@
 {
-  "version": "9.7.5",
-  "tag": "v9.7.5",
-  "asset_name": "gemma-studio-v9.7.5.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.5/gemma-studio-v9.7.5.zip",
-  "sha256": "626981ccbcf261af4bb2ef30ea9c7d9314258f0c53332ed41abfda670f6dfc98",
-  "notes": "Gemma Suite v9.7.5: Simple/Pro UI mode toggle, one-click Auto-Pick Best Model, 4 guided Add-a-Device cards, native macOS installer, cross-OS firewall/port helper, and network_links.py raw-string fix."
+  "version": "9.7.6",
+  "tag": "v9.7.6",
+  "asset_name": "gemma-studio-v9.7.6.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.6/gemma-studio-v9.7.6.zip",
+  "sha256": "5b20a778abe80d17be01477fe6c0ce5c8ac4ca15836dae602d86d2fa3bb37a74",
+  "notes": "Gemma Suite v9.7.6: Power-user release (persistent cluster inventory, node --install-service, live cluster benchmark/tuner, named cluster profiles, OpenAI /v1/ API gateway, redacted diagnostics bundle, zero-config backup/restore)."
 }
