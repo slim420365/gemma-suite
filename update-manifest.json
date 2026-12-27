@@ -1,8 +1,8 @@
 {
-  "version": "9.7.6",
-  "tag": "v9.7.6",
-  "asset_name": "gemma-studio-v9.7.6.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.7.6/gemma-studio-v9.7.6.zip",
-  "sha256": "5b20a778abe80d17be01477fe6c0ce5c8ac4ca15836dae602d86d2fa3bb37a74",
-  "notes": "Gemma Suite v9.7.6: Power-user release (persistent cluster inventory, node --install-service, live cluster benchmark/tuner, named cluster profiles, OpenAI /v1/ API gateway, redacted diagnostics bundle, zero-config backup/restore)."
+  "version": "9.8.0",
+  "tag": "v9.8.0",
+  "asset_name": "gemma-studio-v9.8.0.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.8.0/gemma-studio-v9.8.0.zip",
+  "sha256": "ec463d7a7867e0c4a6ce2360f16affdb529495019248c68882e8a84612d6c21d",
+  "notes": "Gemma Suite v9.8.0 unified release: Gemma Studio v9.8.0 + Gemma Bench v4.3.0 (macOS launcher + stale version fixes) + GemmaTurbo OS v2.7.0 (full 12-file mesh-node parity, removed legacy thor_kiosk.html) + Node Overlay v9.8.0."
 }
