@@ -1,8 +1,14 @@
 {
-  "version": "9.8.1",
-  "tag": "v9.8.1",
-  "asset_name": "gemma-studio-v9.8.1.zip",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.8.1/gemma-studio-v9.8.1.zip",
-  "sha256": "a645ad24ba6876c5bafff5abe6338e9bd7366f6a1773975ba5d8e4ab0042e5d1",
-  "notes": "Gemma Suite v9.8.1: Simplified Basic-User + Power-User PDFs & instructions across Studio v9.8.1, Bench v4.3.0, GemmaTurbo OS v2.7.0, and Node Overlay v9.8.1."
+  "latest_version": "9.9.0",
+  "min_supported_version": "9.7.0",
+  "bench_version": "4.3.0",
+  "gemmaturbo_os_version": "2.7.0",
+  "node_overlay_version": "9.9.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.9.0/gemma-studio-v9.9.0.zip",
+  "sha256": "6583ef64a0c23f089734b90d3aad90c11cf7bdc42a38d8f9b3be687e422116b5",
+  "bench_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.9.0/gemma-bench-v4.3.0.zip",
+  "bench_sha256": "36408485ab4334a7e5e21d8d867c7540e936c9ca720c07274c81ed67ea619a56",
+  "overlay_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.9.0.tar.gz",
+  "overlay_sha256": "5d0b902c13e182eca14d7513dab38b73b423aab95551a4c4b1cb1843a393983b",
+  "release_notes_url": "https://github.com/slim420365/gemma-suite/releases/tag/v9.9.0"
 }
