@@ -1,39 +1,39 @@
 {
-  "suite_version": "9.9.0",
-  "studio_version": "9.9.0",
+  "suite_version": "9.11.0",
+  "studio_version": "9.11.0",
   "bench_version": "4.3.0",
   "gemmaturbo_os_version": "2.7.0",
-  "node_overlay_version": "9.9.0",
+  "node_overlay_version": "9.11.0",
   "assets": {
     "gemma_studio": {
-      "filename": "gemma-studio-v9.9.0.zip",
-      "size": 812116,
-      "sha256": "6583ef64a0c23f089734b90d3aad90c11cf7bdc42a38d8f9b3be687e422116b5",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.9.0/gemma-studio-v9.9.0.zip"
+      "filename": "gemma-studio-v9.11.0.zip",
+      "size": 830478,
+      "sha256": "27cf663c53c41eb64f4491feab69954723a7373197f1f34be688fab82b2b8924",
+      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-studio-v9.11.0.zip"
     },
     "gemma_bench": {
       "filename": "gemma-bench-v4.3.0.zip",
-      "size": 87093,
-      "sha256": "36408485ab4334a7e5e21d8d867c7540e936c9ca720c07274c81ed67ea619a56",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.9.0/gemma-bench-v4.3.0.zip"
+      "size": 87382,
+      "sha256": "fa10356fd2cf56499769dbf8adbee4cfb86e0b0b4b21cee2dd7df9ee79ef7870",
+      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-bench-v4.3.0.zip"
     },
     "gemmaturbo_os_arm64": {
       "filename": "gemmaturbo-os-v2.7.0-arm64.zip",
-      "size": 19907,
-      "sha256": "bc0bdd0b955034977b617a444872e378f837868185357d1062da427e6298a890",
+      "size": 19985,
+      "sha256": "50cc505ecd54e028c749a96c433356a27e5370f2e19b3129f5b4fa03dd3f48b3",
       "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemmaturbo-os-v2.7.0-arm64.zip"
     },
     "gemma_node_overlay": {
-      "filename": "gemma-node-overlay-v9.9.0.tar.gz",
-      "size": 16166,
-      "sha256": "5d0b902c13e182eca14d7513dab38b73b423aab95551a4c4b1cb1843a393983b",
-      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.9.0.tar.gz"
+      "filename": "gemma-node-overlay-v9.11.0.tar.gz",
+      "size": 16239,
+      "sha256": "29bf2ca239370ebea67b7eada3e1d1be12a9180fc5200e8408af6a00ca540346",
+      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.11.0.tar.gz"
     }
   },
   "highlights": [
-    "5-Stop Compute Balance Slider (Local Only -> Gemini Only)",
-    "Per-message quick override pill (Auto / Local / Hybrid / Gemini)",
-    "Pro Mode 'Why Hybrid?' transparency toggle",
-    "Full eGPU + mesh performance stack from v9.8.2"
+    "Token Conservation Engine: prefix-stable caching, rolling summary compression, pre-digest, SQLite exact-match cache",
+    "Live Workload Dispersal & Attribution: per-node & per-model % share breakdown and recent task ledger",
+    "Per-task thinking budget caps & KV-cache quantization recommenders (q4_0 / q8_0 / f16)",
+    "13/13/13 mesh-node parity & executable 0755 scripts by default"
   ]
 }
