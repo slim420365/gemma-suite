@@ -1,14 +1,14 @@
 {
-  "latest_version": "9.11.0",
+  "latest_version": "9.14.4",
   "min_supported_version": "9.7.0",
   "bench_version": "4.3.0",
   "gemmaturbo_os_version": "2.7.0",
-  "node_overlay_version": "9.11.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-studio-v9.11.0.zip",
-  "sha256": "27cf663c53c41eb64f4491feab69954723a7373197f1f34be688fab82b2b8924",
-  "bench_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-bench-v4.3.0.zip",
-  "bench_sha256": "fa10356fd2cf56499769dbf8adbee4cfb86e0b0b4b21cee2dd7df9ee79ef7870",
-  "overlay_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.11.0.tar.gz",
-  "overlay_sha256": "29bf2ca239370ebea67b7eada3e1d1be12a9180fc5200e8408af6a00ca540346",
-  "release_notes_url": "https://github.com/slim420365/gemma-suite/releases/tag/v9.11.0"
+  "node_overlay_version": "9.14.4",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-studio-v9.14.4.zip",
+  "sha256": "2d38e69f4af039a1ec542775913d842c59edb96c5e833904f9fc9e1d7fa2dde7",
+  "bench_url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-bench-v4.3.0.zip",
+  "bench_sha256": "e7e9a05cd83e1cb915e67f240df9b89b934a860859a43b45233b4af1b51830be",
+  "overlay_url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.14.4.tar.gz",
+  "overlay_sha256": "12ad7075fc7d34955c125fad5de57679908ecbd39616c46a8a992a52d3ae3f82",
+  "release_notes_url": "https://github.com/slim420365/gemma-suite/releases/tag/v9.14.4"
 }

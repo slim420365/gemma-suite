@@ -1,39 +1,47 @@
 {
-  "suite_version": "9.11.0",
-  "studio_version": "9.11.0",
+  "suite_version": "9.14.4",
+  "studio_version": "9.14.4",
   "bench_version": "4.3.0",
   "gemmaturbo_os_version": "2.7.0",
-  "node_overlay_version": "9.11.0",
+  "node_overlay_version": "9.14.4",
   "assets": {
     "gemma_studio": {
-      "filename": "gemma-studio-v9.11.0.zip",
-      "size": 830478,
-      "sha256": "27cf663c53c41eb64f4491feab69954723a7373197f1f34be688fab82b2b8924",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-studio-v9.11.0.zip"
+      "filename": "gemma-studio-v9.14.4.zip",
+      "size": 830674,
+      "sha256": "ddcd37e7a423bc161ae3f983549c17a3009436f431450879bf14ec9001acd3f9",
+      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-studio-v9.14.4.zip"
     },
     "gemma_bench": {
       "filename": "gemma-bench-v4.3.0.zip",
       "size": 87382,
-      "sha256": "fa10356fd2cf56499769dbf8adbee4cfb86e0b0b4b21cee2dd7df9ee79ef7870",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.11.0/gemma-bench-v4.3.0.zip"
+      "sha256": "e7e9a05cd83e1cb915e67f240df9b89b934a860859a43b45233b4af1b51830be",
+      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-bench-v4.3.0.zip"
     },
     "gemmaturbo_os_arm64": {
       "filename": "gemmaturbo-os-v2.7.0-arm64.zip",
-      "size": 19985,
-      "sha256": "50cc505ecd54e028c749a96c433356a27e5370f2e19b3129f5b4fa03dd3f48b3",
+      "size": 19987,
+      "sha256": "64b056db5f5c053270ee3960c64aa175b33c3b9b017f09733a851aa4ada8e495",
       "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemmaturbo-os-v2.7.0-arm64.zip"
     },
     "gemma_node_overlay": {
-      "filename": "gemma-node-overlay-v9.11.0.tar.gz",
-      "size": 16239,
-      "sha256": "29bf2ca239370ebea67b7eada3e1d1be12a9180fc5200e8408af6a00ca540346",
-      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.11.0.tar.gz"
+      "filename": "gemma-node-overlay-v9.14.4.tar.gz",
+      "size": 16264,
+      "sha256": "b96ae0cb3c631b696f76bf7c835c981e1305c3cef604e7e8a482acad97d37044",
+      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.14.4.tar.gz"
     }
   },
   "highlights": [
-    "Token Conservation Engine: prefix-stable caching, rolling summary compression, pre-digest, SQLite exact-match cache",
-    "Live Workload Dispersal & Attribution: per-node & per-model % share breakdown and recent task ledger",
-    "Per-task thinking budget caps & KV-cache quantization recommenders (q4_0 / q8_0 / f16)",
-    "13/13/13 mesh-node parity & executable 0755 scripts by default"
-  ]
+    "Hotfix: Fixed Bazzite / Wayland / KDE Plasma crash when opening or clicking files in credentials.json picker",
+    "Scoped GTK HeaderBar & shutdown hooks strictly to main WebKitWebView window (skip Gtk.Dialog/file choosers)",
+    "Defaulted GTK_USE_PORTAL=0 on Linux to prevent XDG Desktop Portal / Gamescope crashes",
+    "Full v9.11.0 Token Optimizer, Workload Dispersal & 13/13/13 parity"
+  ],
+  "version": "9.14.4",
+  "studio_sha256": "2d38e69f4af039a1ec542775913d842c59edb96c5e833904f9fc9e1d7fa2dde7",
+  "studio_size": 846893,
+  "bench_sha256": "d5ce464faa579367c6f07ac79755517060d9a144150a6e86b6f27493198a316a",
+  "bench_size": 87214,
+  "gemmaturbo_sha256": "c3faa4ea4d982242f7faff783d6cd812f91f40b6f57e893bf9f577668881a6d3",
+  "overlay_sha256": "12ad7075fc7d34955c125fad5de57679908ecbd39616c46a8a992a52d3ae3f82",
+  "notes": "v9.14.4: Always-visible 3-tier Kid | Basic | Pro segmented mode switcher (nothing removed), synced to /api/system/ui-mode, all 6 PDFs freshly rendered, 15/15/15 parity."
 }
