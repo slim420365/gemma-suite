@@ -1,5 +1,5 @@
 {
-  "version": "11.2.2",
+  "version": "11.2.3",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
   "channel": "stable",
@@ -22,6 +22,6 @@
       "sha256": "d5f3774cc08582fbe8e37a56f9c9fdddd89243d9c57839f07181be3ebdafce24"
     }
   },
-  "tag": "v11.2.2",
-  "notes": "v11.2.2 Hotfix: restores the topbar Mesh popover menu (fixes CSS overflow clipping + adds viewport-clamped fixed-position anchoring), unifies the Model Settings button to a crisp SVG gear icon across every theme & OS, and enforces strict public-only release assets."
+  "tag": "v11.2.3",
+  "notes": "v11.2.3 Hotfix: fixes instant chat UnboundLocalError on runtime_options, adds real OpenAI SSE streaming on /v1/chat/completions for live Studio-to-Studio Compute Mesh offload & Test Speed (deduplicating peers), clamps the Mesh popover inside the window frame, adds scrolling to the Theme Picker, adds a sticky Close button to Model Settings, fixes dark-mode contrast on Notification Center & chat Copy buttons, and fixes full-width chat input."
 }
