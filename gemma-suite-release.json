@@ -1,5 +1,5 @@
 {
-  "version": "11.2.1",
+  "version": "11.2.2",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
   "channel": "stable",
@@ -22,6 +22,6 @@
       "sha256": "d5f3774cc08582fbe8e37a56f9c9fdddd89243d9c57839f07181be3ebdafce24"
     }
   },
-  "tag": "v11.2.1",
-  "notes": "v11.2.1 Hotfix: fixes 2-way pairing handshake (save_mesh_config -> _save_config & saved_nodes), eliminates duplicate peer rows, makes firewall unlock strictly one-time-ever (reads firewalld XML + local stamp), fixes Fleet Rack button contrast, and unifies all desktop & GemmaTurbo OS Game/AI Mode icons to the Bazzite Game Mode icon set."
+  "tag": "v11.2.2",
+  "notes": "v11.2.2 Hotfix: restores the topbar Mesh popover menu (fixes CSS overflow clipping + adds viewport-clamped fixed-position anchoring), unifies the Model Settings button to a crisp SVG gear icon across every theme & OS, and enforces strict public-only release assets."
 }
