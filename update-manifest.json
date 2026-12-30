@@ -1,13 +1,13 @@
 {
-  "version": "11.2.1",
+  "version": "11.2.2",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
-  "tag": "v11.2.1",
+  "tag": "v11.2.2",
   "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.1/gemma-studio-v11.2.1.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.2/gemma-studio-v11.2.2.zip",
   "asset_name": "gemma-studio-v11.1.0.zip",
-  "sha256": "a6c73392c94da85ba8e71f91a4b9c7d805956f7360d283a4a4521d93165b596a",
+  "sha256": "df02a2976768efd760673d0a6406655b13cffb2c42a3f2a43be6e4b45036a895",
   "size": 2113880,
-  "size_bytes": 1925910,
-  "notes": "v11.2.1 Hotfix: fixes 2-way pairing handshake (save_mesh_config -> _save_config & saved_nodes), eliminates duplicate peer rows, makes firewall unlock strictly one-time-ever (reads firewalld XML + local stamp), fixes Fleet Rack button contrast, and unifies all desktop & GemmaTurbo OS Game/AI Mode icons to the Bazzite Game Mode icon set."
+  "size_bytes": 1926424,
+  "notes": "v11.2.2 Hotfix: restores the topbar Mesh popover menu (fixes CSS overflow clipping + adds viewport-clamped fixed-position anchoring), unifies the Model Settings button to a crisp SVG gear icon across every theme & OS, and enforces strict public-only release assets."
 }
