@@ -38,5 +38,3 @@
 ## Documentation
 All up-to-date manuals are attached directly to the [v11.2.1 Release](https://github.com/slim420365/gemma-suite/releases/tag/v11.2.1):
 - `Gemma-Suite-v11.2.1-Complete-Manual.pdf`
-- `Gemma-Suite-v11.2.1-Counterpart-Build-Guide.pdf`
-- `Gemma-Suite-v11.2.1-Android-APK-Build-Blueprint.pdf`
