@@ -1,13 +1,13 @@
 {
-  "version": "11.2.2",
+  "version": "11.2.3",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
-  "tag": "v11.2.2",
+  "tag": "v11.2.3",
   "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.2/gemma-studio-v11.2.2.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.3/gemma-studio-v11.2.3.zip",
   "asset_name": "gemma-studio-v11.1.0.zip",
-  "sha256": "df02a2976768efd760673d0a6406655b13cffb2c42a3f2a43be6e4b45036a895",
+  "sha256": "b668391a81f1da96d91bc4c122bcc3e1ca8feb549e1f5b7d6cdba01bbeb2c28f",
   "size": 2113880,
-  "size_bytes": 1926424,
-  "notes": "v11.2.2 Hotfix: restores the topbar Mesh popover menu (fixes CSS overflow clipping + adds viewport-clamped fixed-position anchoring), unifies the Model Settings button to a crisp SVG gear icon across every theme & OS, and enforces strict public-only release assets."
+  "size_bytes": 1930477,
+  "notes": "v11.2.3 Hotfix: fixes instant chat UnboundLocalError on runtime_options, adds real OpenAI SSE streaming on /v1/chat/completions for live Studio-to-Studio Compute Mesh offload & Test Speed (deduplicating peers), clamps the Mesh popover inside the window frame, adds scrolling to the Theme Picker, adds a sticky Close button to Model Settings, fixes dark-mode contrast on Notification Center & chat Copy buttons, and fixes full-width chat input."
 }
