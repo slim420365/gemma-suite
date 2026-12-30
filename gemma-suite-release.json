@@ -1,47 +1,27 @@
 {
-  "suite_version": "9.14.4",
-  "studio_version": "9.14.4",
-  "bench_version": "4.3.0",
-  "gemmaturbo_os_version": "2.7.0",
-  "node_overlay_version": "9.14.4",
+  "version": "11.2.1",
+  "bench_version": "5.0.0",
+  "os_version": "3.2.0",
+  "channel": "stable",
+  "release_title": "Gemma Suite v11.1.0 \u2014 Zero-Config UDP 48420 LAN/USB-C/Tailscale Discovery, Multi-Port Probe & Instant 6-Digit Pairing",
   "assets": {
-    "gemma_studio": {
-      "filename": "gemma-studio-v9.14.4.zip",
-      "size": 830674,
-      "sha256": "ddcd37e7a423bc161ae3f983549c17a3009436f431450879bf14ec9001acd3f9",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-studio-v9.14.4.zip"
+    "gemma-studio-v11.1.0.zip": {
+      "size": 2113880,
+      "sha256": "aceffe3a3ecaf7c545df770882a6d48686626663ac23a9bc20e2f4e2be8a7773"
     },
-    "gemma_bench": {
-      "filename": "gemma-bench-v4.3.0.zip",
-      "size": 87382,
-      "sha256": "e7e9a05cd83e1cb915e67f240df9b89b934a860859a43b45233b4af1b51830be",
-      "url": "https://github.com/slim420365/gemma-suite/releases/download/v9.14.4/gemma-bench-v4.3.0.zip"
+    "gemma-bench-v5.0.0.zip": {
+      "size": 390324,
+      "sha256": "c50c27e52fdf430028aa7b3638b8299465cb91a6db836a628a5e4b71db76b48f"
     },
-    "gemmaturbo_os_arm64": {
-      "filename": "gemmaturbo-os-v2.7.0-arm64.zip",
-      "size": 19987,
-      "sha256": "64b056db5f5c053270ee3960c64aa175b33c3b9b017f09733a851aa4ada8e495",
-      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemmaturbo-os-v2.7.0-arm64.zip"
+    "gemmaturbo-os-v3.2.0-arm64.zip": {
+      "size": 348533,
+      "sha256": "bf24802aabf9bb0354623f8e224c785da1cc23db27bd5df12852bf0f63e24928"
     },
-    "gemma_node_overlay": {
-      "filename": "gemma-node-overlay-v9.14.4.tar.gz",
-      "size": 16264,
-      "sha256": "b96ae0cb3c631b696f76bf7c835c981e1305c3cef604e7e8a482acad97d37044",
-      "url": "https://github.com/slim420365/gemmaturbo-os/releases/download/v2.7.0/gemma-node-overlay-v9.14.4.tar.gz"
+    "gemma-node-overlay-v11.1.0.tar.gz": {
+      "size": 327676,
+      "sha256": "d5f3774cc08582fbe8e37a56f9c9fdddd89243d9c57839f07181be3ebdafce24"
     }
   },
-  "highlights": [
-    "Hotfix: Fixed Bazzite / Wayland / KDE Plasma crash when opening or clicking files in credentials.json picker",
-    "Scoped GTK HeaderBar & shutdown hooks strictly to main WebKitWebView window (skip Gtk.Dialog/file choosers)",
-    "Defaulted GTK_USE_PORTAL=0 on Linux to prevent XDG Desktop Portal / Gamescope crashes",
-    "Full v9.11.0 Token Optimizer, Workload Dispersal & 13/13/13 parity"
-  ],
-  "version": "9.14.4",
-  "studio_sha256": "2d38e69f4af039a1ec542775913d842c59edb96c5e833904f9fc9e1d7fa2dde7",
-  "studio_size": 846893,
-  "bench_sha256": "d5ce464faa579367c6f07ac79755517060d9a144150a6e86b6f27493198a316a",
-  "bench_size": 87214,
-  "gemmaturbo_sha256": "c3faa4ea4d982242f7faff783d6cd812f91f40b6f57e893bf9f577668881a6d3",
-  "overlay_sha256": "12ad7075fc7d34955c125fad5de57679908ecbd39616c46a8a992a52d3ae3f82",
-  "notes": "v9.14.4: Always-visible 3-tier Kid | Basic | Pro segmented mode switcher (nothing removed), synced to /api/system/ui-mode, all 6 PDFs freshly rendered, 15/15/15 parity."
+  "tag": "v11.2.1",
+  "notes": "v11.2.1 Hotfix: fixes 2-way pairing handshake (save_mesh_config -> _save_config & saved_nodes), eliminates duplicate peer rows, makes firewall unlock strictly one-time-ever (reads firewalld XML + local stamp), fixes Fleet Rack button contrast, and unifies all desktop & GemmaTurbo OS Game/AI Mode icons to the Bazzite Game Mode icon set."
 }
