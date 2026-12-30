@@ -1,13 +1,13 @@
 {
-  "version": "11.2.3",
+  "version": "11.2.4",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
-  "tag": "v11.2.3",
+  "tag": "v11.2.4",
   "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.3/gemma-studio-v11.2.3.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.4/gemma-studio-v11.2.4.zip",
   "asset_name": "gemma-studio-v11.1.0.zip",
-  "sha256": "b668391a81f1da96d91bc4c122bcc3e1ca8feb549e1f5b7d6cdba01bbeb2c28f",
+  "sha256": "76e70468ad5752490fd7a06f0189b1736e6f4eb4366239d525204130e8f4113e",
   "size": 2113880,
-  "size_bytes": 1930477,
-  "notes": "v11.2.3 Hotfix: fixes instant chat UnboundLocalError on runtime_options, adds real OpenAI SSE streaming on /v1/chat/completions for live Studio-to-Studio Compute Mesh offload & Test Speed (deduplicating peers), clamps the Mesh popover inside the window frame, adds scrolling to the Theme Picker, adds a sticky Close button to Model Settings, fixes dark-mode contrast on Notification Center & chat Copy buttons, and fixes full-width chat input."
+  "size_bytes": 1938945,
+  "notes": "v11.2.4 Release: consolidates Closet Stack & QR Pairing, Devices & Bench Hub, and Fleet Rack into ONE unified 3-tab Devices, Mesh & Pairing Hub; reorganizes and trims Settings into 3 cohesive groups; fixes View Mode (Standard/Compact/Focus) and Toggle Quick Controls; plus includes all v11.2.3 chat crash, live Mesh SSE, and UI contrast fixes."
 }
