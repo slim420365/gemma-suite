@@ -1,25 +1,26 @@
 {
-  "version": "12.4.0",
-  "tag": "v12.4.0",
+  "version": "12.4.1",
+  "tag": "v12.4.1",
   "bench_version": "5.1.1",
-  "gemmaturbo_os_version": "4.4.0",
-  "notes": "Gemma Suite v12.4.0 (Bench v5.1.1) + GemmaTurbo OS v4.4.0: Bundles Armada System UI v1.5.1 (18 colorways, Light/Dark toggle, unique multicolor Theme Pulse, Full RGB Rainbow, Static Clean, Power Menu theming), Clean Console Home v1.5.0 (bottom-flush tiles, raised focused tile, ghost-free hero backdrop), and 1080p 60fps VP9+Opus Boot & Close Animations.",
+  "gemmaturbo_os_version": "5.0.0",
+  "bootc_image": "ghcr.io/slim420365/gemmaturbo-os:v5.0.0",
+  "notes": "Gemma Suite v12.4.1 (Bench v5.1.1) + GemmaTurbo OS v5.0.0 (AYN Thor Native bootc Edition): Adds full derived bootc OS layer (Containerfile FROM ghcr.io/armada-os/armada:beta + native ARM64 GHCR workflow), native PySide6 QtWebEngine dual-screen Gemma Studio (zero Firefox, 100% shared Desktop + Game Mode Setup Wizard), Thor Bottom AI Deck on DSI-1 via armada-run-bottom, native Decky QAM plugin (GemmaTurbo Control), 8-zone joystick RGB AI sync, Clamshell Accelerator Guard, Adreno 740 Vulkan toggle, Activity/Notifications drawer gamepad fix, Fedora Flatpak Chrome --app= standalone window fix, Updater spinning cursor fix, and permanent removal of Gemma-Active-Theme.",
   "assets": {
-    "gemma-studio-v12.4.0.zip": {
-      "size": 4758026,
-      "sha256": "999df689e6772df3a7824c3f9b6a303add64712edfa69e8bb927e992edfab7cd"
+    "gemma-studio-v12.4.1.zip": {
+      "size": 4758277,
+      "sha256": "99dbd5b4a28f20bc4966a4e7f4b8cdac1061b039bf8acc3d85d14392706b940c"
     },
     "gemma-bench-v5.1.1.zip": {
       "size": 336240,
       "sha256": "dfe9fe546e2bc0976040cadef0d7e50d8ad797c5d149acff49cef4b36cec3d26"
     },
-    "gemmaturbo-os-v4.4.0-arm64.zip": {
-      "size": 2893209,
-      "sha256": "a348bc2c3a116d6d018ae9c0963f6751f972a6cd806f2133244b420f7c589dfb"
+    "gemmaturbo-os-v5.0.0-arm64.zip": {
+      "size": 7327806,
+      "sha256": "6551f27744df94290cbbdf170e84d629604127d1875f7a1f47dba8bafeb13387"
     },
-    "gemma-node-overlay-v12.4.0.tar.gz": {
-      "size": 2849850,
-      "sha256": "1f095be3caac28c34eb38dccecf6d5411bbb0f36ba033cccf917a2f98fa31cd2"
+    "gemma-node-overlay-v12.4.1.tar.gz": {
+      "size": 2849491,
+      "sha256": "9426f7ec5bba0958c3e10d1d431a8630c6f63c82111a8809e8704dad0418b775"
     }
   }
 }

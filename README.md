@@ -1,12 +1,9 @@
-# Gemma Suite v12.4.0
+# Gemma Suite v12.4.1 (Studio v12.4.1 · Bench v5.1.1)
 
-Local-first AI studio, benchmarking suite, and multi-device mesh workspace powered by Gemma & Gemini.
+Local-first AI workstation and multi-device compute mesh built for Gemma and Gemini.
 
-## Included in Release `v12.4.0`
-- **Gemma Studio `v12.4.0`** (`gemma-studio-v12.4.0.zip`) — Full local + cloud AI studio with synced `mesh-node/` overlay.
-- **Gemma Bench `v5.1.1`** (`gemma-bench-v5.1.1.zip`) — Local model benchmarking & evaluation toolkit.
-- **Complete Manual** (`Gemma-Suite-v12.4.0-Complete-Manual.pdf`)
-
-## Highlights in `v12.4.0`
-- Synced `mesh-node/` parity with **GemmaTurbo OS `v4.4.0`** (Armada System UI `v1.5.1`, Clean Console Home `v1.5.0`, and custom 1080p 60fps VP9+Opus Boot & Close animations).
-- Automated Ollama ARM64 bootstrap, unified `.venv` health verification, and built-in redacted diagnostic reporting (`Ctrl+Shift+B`).
+## What's New in v12.4.1
+- **Standalone Flatpak Chrome/Chromium App Mode**: Automatically launches `com.google.Chrome` / `org.chromium.Chromium` in `--app=` standalone window mode on Linux desktops (no Firefox tab fallback, no premature backend shutdown).
+- **Updater Launcher Fix**: Sets `StartupNotify=false` on desktop launchers so the desktop cursor never hangs.
+- **Gamepad Drawer Navigation Fix**: Activity & Notifications drawer (`Mark read`, `Clear`, `Rescan Apps`) now scopes controller focus and dispatches full pointer/mouse click events.
+- **Synced with GemmaTurbo OS v5.0.0** (AYN Thor Native `bootc` Edition).
