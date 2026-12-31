@@ -144,7 +144,7 @@ exec python3 "${INSTALL_DIR}/gemma_studio_quickask.py"
 EOF
 chmod +x "${BIN_DIR}/gemma-studio-quickask"
 
-if command -v gsettings >/dev/null 2>&1; then
+if command -v gsettings >/dev/null 2>&1 && gsettings list-schemas 2>/dev/null | grep -qx "org.gnome.settings-daemon.plugins.media-keys"; then
   python3 - "${BIN_DIR}/gemma-studio-quickask" <<'PYEOF' || true
 import ast, subprocess, sys
 cmd = sys.argv[1]
@@ -269,7 +269,7 @@ fi
 
 # v12.3.4: Automatically open LAN pairing ports (8420/tcp, 8421/tcp, 48420/udp) on firewalld/ufw
 if [[ "${GEMMA_SKIP_FIREWALL:-0}" != "1" && -x "${INSTALL_DIR}/venv/bin/python" ]]; then
-  GEMMA_STUDIO_DATA_DIR="${INSTALL_DIR}" "${INSTALL_DIR}/venv/bin/python" -m backend.firewall_setup --apply || true
+  PYTHONPATH="${INSTALL_DIR}/app:${PYTHONPATH:-}" GEMMA_STUDIO_DATA_DIR="${INSTALL_DIR}" "${INSTALL_DIR}/venv/bin/python" -m backend.firewall_setup --apply || true
 fi
 
 step "6/6" "Verifying live backend health"

@@ -6,20 +6,20 @@
   "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs.",
   "assets": {
     "gemma-studio-v12.3.4.zip": {
-      "size": 2279596,
-      "sha256": "70f1e6dd9ba1901384577b3f74b95784beed7525ffe095172381e88ff4282e0e"
+      "size": 2279671,
+      "sha256": "fa153c936ebc864d543b90e6e8584f0466b4021decffb2204f92bc4af1e179c5"
     },
     "gemma-bench-v5.1.1.zip": {
       "size": 336240,
       "sha256": "dfe9fe546e2bc0976040cadef0d7e50d8ad797c5d149acff49cef4b36cec3d26"
     },
     "gemmaturbo-os-v4.3.4-arm64.zip": {
-      "size": 412186,
-      "sha256": "ae676b9f8a07a4a29ea4db913d33a05dc9e3634d3788e3b578a91bc5f7aacb20"
+      "size": 413289,
+      "sha256": "d7a39657293f1cb2fa15e9aa08887084794e502ad714ed68c52c94d8c7f25773"
     },
     "gemma-node-overlay-v12.3.4.tar.gz": {
-      "size": 351864,
-      "sha256": "e720d3008c863fedd25cf397c98ac3f93ba24a533eb92e31dbd6080ce40dcb92"
+      "size": 351867,
+      "sha256": "b45ddd93bbc722fd783272e1e9179a26c5404dcac76514e90838237160a4f4fb"
     }
   }
 }
