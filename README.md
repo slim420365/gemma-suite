@@ -1,23 +1,12 @@
-# Gemma Suite v12.3.4 (Gemma Studio v12.3.4 + Gemma Bench v5.1.1)
+# Gemma Suite v12.4.0
 
-A local-first, cross-platform AI workstation, distributed home compute mesh, and portable hardware repair diagnostics suite built around **Google Gemma** (via Ollama) and optional **Gemini Cloud** escalation.
+Local-first AI studio, benchmarking suite, and multi-device mesh workspace powered by Gemma & Gemini.
 
-## Release Assets (`v12.3.4`)
-- **`gemma-studio-v12.3.4.zip`** (`.sha256`) — Full-Fat Gemma Studio workstation (Linux, Windows, macOS, ARM64)
-- **`gemma-bench-v5.1.1.zip`** (`.sha256`) — Zero-install portable Ventoy repair & diagnostics workstation
-- **`Gemma-Suite-v12.3.4-Complete-Manual.pdf`** — Complete installation, mesh, mobile, and troubleshooting manual
-- **`gemma-suite-release.json`** & **`update-manifest.json`** — Verified release checksums and updater metadata
+## Included in Release `v12.4.0`
+- **Gemma Studio `v12.4.0`** (`gemma-studio-v12.4.0.zip`) — Full local + cloud AI studio with synced `mesh-node/` overlay.
+- **Gemma Bench `v5.1.1`** (`gemma-bench-v5.1.1.zip`) — Local model benchmarking & evaluation toolkit.
+- **Complete Manual** (`Gemma-Suite-v12.4.0-Complete-Manual.pdf`)
 
-## What's New in v12.3.4
-- **Unified Automatic Crash, Failure & Miscommunication Logging:** Shared `gemma_core/debug_logger.py` automatically captures uncaught crashes, HTTP 4xx/5xx failures, mesh/Ollama miscommunications, and browser JS errors with automatic secret redaction.
-- **Instant Bug Reporter & Gemini-Ready Log Export:** Click **Report Bug / Logs** (or press `Ctrl+Shift+B`) in Gemma Studio or Gemma Bench to record a bug and export a single `.txt` or `.json` troubleshooting bundle.
-- **Buried Hidden Developer Settings (Optional External BYO Stage):** OFF by default so Gemma Studio remains 100% Gemma & Gemini out of the box; power users can press `Ctrl+Shift+E` to optionally poll Claude, OpenAI, or custom OpenAI-compatible/Ollama endpoints.
-- **One-Scan Thin Client QR Onboarding:** Meta Quest QR Scanner & iPhone Camera scan `/pair-qr` to auto-join (`/join`) and install an Apple `.mobileconfig` Web Clip on iOS.
-- **Pocketable Hybrid Mobile Backend:** Tailscale-aware pairing (`/api/mobile/remote-setup`), compressed delta sync (`/api/mobile/sync`), Push-to-Mesh Job Handoff (`/api/companion/jobs`), and adaptive cellular/Wi-Fi headers.
-- **Consolidated 2-Request Frontend:** Bundled CSS & JS (`gemma-studio.bundle.css` + `gemma-studio.bundle.js`) with Service Worker precaching.
-
-## Quick Install
-- **Linux:** Extract `gemma-studio-v12.3.4.zip` and run `bash Install-Gemma-Studio.sh`
-- **Windows:** Extract `gemma-studio-v12.3.4.zip` and double-click `Install-Gemma-Studio.bat`
-- **macOS:** Extract `gemma-studio-v12.3.4.zip` and double-click `Install-Gemma-Studio-macOS.command`
-- **Companion Console Handheld OS:** See [gemmaturbo-os v4.3.4](https://github.com/slim420365/gemmaturbo-os)
+## Highlights in `v12.4.0`
+- Synced `mesh-node/` parity with **GemmaTurbo OS `v4.4.0`** (Armada System UI `v1.5.1`, Clean Console Home `v1.5.0`, and custom 1080p 60fps VP9+Opus Boot & Close animations).
+- Automated Ollama ARM64 bootstrap, unified `.venv` health verification, and built-in redacted diagnostic reporting (`Ctrl+Shift+B`).

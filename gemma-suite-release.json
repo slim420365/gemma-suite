@@ -1,25 +1,25 @@
 {
-  "version": "12.3.4",
-  "tag": "v12.3.4",
+  "version": "12.4.0",
+  "tag": "v12.4.0",
   "bench_version": "5.1.1",
-  "gemmaturbo_os_version": "4.3.4",
-  "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs.",
+  "gemmaturbo_os_version": "4.4.0",
+  "notes": "Gemma Suite v12.4.0 (Bench v5.1.1) + GemmaTurbo OS v4.4.0: Bundles Armada System UI v1.5.1 (18 colorways, Light/Dark toggle, unique multicolor Theme Pulse, Full RGB Rainbow, Static Clean, Power Menu theming), Clean Console Home v1.5.0 (bottom-flush tiles, raised focused tile, ghost-free hero backdrop), and 1080p 60fps VP9+Opus Boot & Close Animations.",
   "assets": {
-    "gemma-studio-v12.3.4.zip": {
-      "size": 2279671,
-      "sha256": "fa153c936ebc864d543b90e6e8584f0466b4021decffb2204f92bc4af1e179c5"
+    "gemma-studio-v12.4.0.zip": {
+      "size": 4758026,
+      "sha256": "999df689e6772df3a7824c3f9b6a303add64712edfa69e8bb927e992edfab7cd"
     },
     "gemma-bench-v5.1.1.zip": {
       "size": 336240,
       "sha256": "dfe9fe546e2bc0976040cadef0d7e50d8ad797c5d149acff49cef4b36cec3d26"
     },
-    "gemmaturbo-os-v4.3.4-arm64.zip": {
-      "size": 413289,
-      "sha256": "d7a39657293f1cb2fa15e9aa08887084794e502ad714ed68c52c94d8c7f25773"
+    "gemmaturbo-os-v4.4.0-arm64.zip": {
+      "size": 2893209,
+      "sha256": "a348bc2c3a116d6d018ae9c0963f6751f972a6cd806f2133244b420f7c589dfb"
     },
-    "gemma-node-overlay-v12.3.4.tar.gz": {
-      "size": 351867,
-      "sha256": "b45ddd93bbc722fd783272e1e9179a26c5404dcac76514e90838237160a4f4fb"
+    "gemma-node-overlay-v12.4.0.tar.gz": {
+      "size": 2849850,
+      "sha256": "1f095be3caac28c34eb38dccecf6d5411bbb0f36ba033cccf917a2f98fa31cd2"
     }
   }
 }

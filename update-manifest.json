@@ -1,13 +1,13 @@
 {
-  "version": "12.3.4",
-  "bench_version": "5.0.0",
-  "os_version": "3.2.0",
-  "tag": "v12.3.4",
-  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.3.4/gemma-studio-v12.3.4.zip",
-  "asset_name": "gemma-studio-v11.1.0.zip",
-  "sha256": "fa153c936ebc864d543b90e6e8584f0466b4021decffb2204f92bc4af1e179c5",
-  "size": 2113880,
-  "size_bytes": 2279671,
-  "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs."
+  "version": "12.4.0",
+  "bench_version": "5.1.1",
+  "os_version": "4.4.0",
+  "tag": "v12.4.0",
+  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.4.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.4.0/gemma-studio-v12.4.0.zip",
+  "asset_name": "gemma-studio-v12.4.0.zip",
+  "sha256": "999df689e6772df3a7824c3f9b6a303add64712edfa69e8bb927e992edfab7cd",
+  "size": 4758026,
+  "size_bytes": 4758026,
+  "notes": "Gemma Suite v12.4.0 (Bench v5.1.1) + GemmaTurbo OS v4.4.0: Bundles Armada System UI v1.5.1 (18 colorways, Light/Dark toggle, unique multicolor Theme Pulse, Full RGB Rainbow, Static Clean, Power Menu theming), Clean Console Home v1.5.0 (bottom-flush tiles, raised focused tile, ghost-free hero backdrop), and 1080p 60fps VP9+Opus Boot & Close Animations."
 }
