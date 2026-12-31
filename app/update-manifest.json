@@ -1,0 +1,13 @@
+{
+  "version": "12.3.4",
+  "bench_version": "5.0.0",
+  "os_version": "3.2.0",
+  "tag": "v12.3.4",
+  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.3.4/gemma-studio-v12.3.4.zip",
+  "asset_name": "gemma-studio-v11.1.0.zip",
+  "sha256": "a36ac43fd7680dc0194c6d33ff873bc6b13559ce3b2995a069f4d0e03b54cf5d",
+  "size": 2113880,
+  "size_bytes": 2279593,
+  "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs."
+}

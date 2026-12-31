@@ -1,13 +1,13 @@
 {
-  "version": "11.2.4",
+  "version": "12.3.4",
   "bench_version": "5.0.0",
   "os_version": "3.2.0",
-  "tag": "v11.2.4",
+  "tag": "v12.3.4",
   "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v11.1.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v11.2.4/gemma-studio-v11.2.4.zip",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.3.4/gemma-studio-v12.3.4.zip",
   "asset_name": "gemma-studio-v11.1.0.zip",
-  "sha256": "76e70468ad5752490fd7a06f0189b1736e6f4eb4366239d525204130e8f4113e",
+  "sha256": "70f1e6dd9ba1901384577b3f74b95784beed7525ffe095172381e88ff4282e0e",
   "size": 2113880,
-  "size_bytes": 1938945,
-  "notes": "v11.2.4 Release: consolidates Closet Stack & QR Pairing, Devices & Bench Hub, and Fleet Rack into ONE unified 3-tab Devices, Mesh & Pairing Hub; reorganizes and trims Settings into 3 cohesive groups; fixes View Mode (Standard/Compact/Focus) and Toggle Quick Controls; plus includes all v11.2.3 chat crash, live Mesh SSE, and UI contrast fixes."
+  "size_bytes": 2279596,
+  "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs."
 }

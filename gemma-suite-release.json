@@ -1,27 +1,25 @@
 {
-  "version": "11.2.4",
-  "bench_version": "5.0.0",
-  "os_version": "3.2.0",
-  "channel": "stable",
-  "release_title": "Gemma Suite v11.1.0 \u2014 Zero-Config UDP 48420 LAN/USB-C/Tailscale Discovery, Multi-Port Probe & Instant 6-Digit Pairing",
+  "version": "12.3.4",
+  "tag": "v12.3.4",
+  "bench_version": "5.1.1",
+  "gemmaturbo_os_version": "4.3.4",
+  "notes": "Gemma Suite v12.3.4 (Bench v5.1.1) + GemmaTurbo OS v4.3.4: Full master refresh with one-click Armada OS installer + auto install logging, unified automatic crash/failure/miscommunication logging + instant Bug Reporter & Gemini-ready log export across Studio, Bench, and GemmaTurbo OS, buried opt-in external model provider stage (OFF by default), and fully refreshed manuals, handbooks, blueprints, and READMEs.",
   "assets": {
-    "gemma-studio-v11.1.0.zip": {
-      "size": 2113880,
-      "sha256": "aceffe3a3ecaf7c545df770882a6d48686626663ac23a9bc20e2f4e2be8a7773"
+    "gemma-studio-v12.3.4.zip": {
+      "size": 2279596,
+      "sha256": "70f1e6dd9ba1901384577b3f74b95784beed7525ffe095172381e88ff4282e0e"
     },
-    "gemma-bench-v5.0.0.zip": {
-      "size": 390324,
-      "sha256": "c50c27e52fdf430028aa7b3638b8299465cb91a6db836a628a5e4b71db76b48f"
+    "gemma-bench-v5.1.1.zip": {
+      "size": 336240,
+      "sha256": "dfe9fe546e2bc0976040cadef0d7e50d8ad797c5d149acff49cef4b36cec3d26"
     },
-    "gemmaturbo-os-v3.2.0-arm64.zip": {
-      "size": 348533,
-      "sha256": "bf24802aabf9bb0354623f8e224c785da1cc23db27bd5df12852bf0f63e24928"
+    "gemmaturbo-os-v4.3.4-arm64.zip": {
+      "size": 412186,
+      "sha256": "ae676b9f8a07a4a29ea4db913d33a05dc9e3634d3788e3b578a91bc5f7aacb20"
     },
-    "gemma-node-overlay-v11.1.0.tar.gz": {
-      "size": 327676,
-      "sha256": "d5f3774cc08582fbe8e37a56f9c9fdddd89243d9c57839f07181be3ebdafce24"
+    "gemma-node-overlay-v12.3.4.tar.gz": {
+      "size": 351864,
+      "sha256": "e720d3008c863fedd25cf397c98ac3f93ba24a533eb92e31dbd6080ce40dcb92"
     }
-  },
-  "tag": "v11.2.4",
-  "notes": "v11.2.4 Release: consolidates Closet Stack & QR Pairing, Devices & Bench Hub, and Fleet Rack into ONE unified 3-tab Devices, Mesh & Pairing Hub; reorganizes and trims Settings into 3 cohesive groups; fixes View Mode (Standard/Compact/Focus) and Toggle Quick Controls; plus includes all v11.2.3 chat crash, live Mesh SSE, and UI contrast fixes."
+  }
 }
