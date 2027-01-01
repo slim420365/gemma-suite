@@ -1,7 +1,7 @@
-# Gemma Suite v12.19.1
+# Gemma Suite v12.19.2
 
-- **Gemma Studio**: `v12.19.1`
-- **Gemma Bench**: `v5.14.1`
-- **GemmaTurbo OS**: `v6.4.1` (`ghcr.io/slim420365/gemmaturbo-os:v6.4.1`)
+- **Gemma Studio**: `v12.19.2`
+- **Gemma Bench**: `v5.14.2`
+- **GemmaTurbo OS**: `v6.4.2` (`ghcr.io/slim420365/gemmaturbo-os:v6.4.2`)
 
-Gemma Suite v12.19.1 (Studio v12.19.1 + Bench v5.14.1) + GemmaTurbo OS v6.4.1: Fixes build-bootc.yml default BASE_IMAGE to Fedora 44 (Linux 7.3.11+ native Thor dual-OLED kernel), preserves all 0755/0440 permissions inside archives, upgrades ZRAM to zstd (4.6x compression), disables 150+ MB of handheld bloat at boot (geoclue, cups, abrt, xwaylandvideobridge), and upgrades Mode-Aware Turbo RAM Boost to reclaim Decky plugin_loader (221 MB) in AI Mode while keeping games/Steam/Decky 100% protected in Gaming Mode.
+Gemma Suite v12.19.2 (Studio v12.19.2 + Bench v5.14.2) + GemmaTurbo OS v6.4.2: Ships all 8 Phase 0 AYN Thor hardware bug fixes — independent Thor-only Qualcomm ABL /boot/efi/KERNEL boot sync hook (qcs8550-ayn-thor.dtb), Top-Screen scrollable First-Boot Setup Wizard with clean deferred UID 1000 rename, Wayland 'W' taskbar icon elimination, two-way Bottom Deck <-> KDE powerprofilesctl sync, legacy plugin/shortcut scrubbing, deduplicated Gemma Studio launcher with unified OS+Studio+Flatpak+Steam System Updater, fixed Decky v3.3.1 'GemmaTurbo Control' plugin export, and duplicate python3-pyqt6 removal.
