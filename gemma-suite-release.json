@@ -1,26 +1,28 @@
 {
-  "version": "12.5.0",
-  "tag": "v12.5.0",
-  "bench_version": "5.1.1",
-  "gemmaturbo_os_version": "5.1.0",
-  "bootc_image": "ghcr.io/slim420365/gemmaturbo-os:v5.1.0",
-  "notes": "Gemma Suite v12.5.0 (Studio v12.5.0 + Bench v5.1.1) + GemmaTurbo OS v5.1.0 (AYN Thor Native bootc Edition): Rolls every verified desktop and handheld fix into one unified release \u2014 true independent native GTK/WebKitGTK desktop app for Gemma Studio on Linux (zero Chrome/Firefox fallback, auto-configured system-site-packages + pywebview + StartupNotify=false + full gemma_core sync), omnipresent Thor Bottom AI Deck on DSI-1 across both Game Mode and Desktop Mode at boot, working Adreno 740 Vulkan atomic toggle and passwordless armada-power profile switching, full First-Boot & Upgrade Setup Wizard with custom Linux username/password + wheel root privileges, Tailscale Mesh pairing, starter Gemma model pull, and fixed Containerfile Decky baker.",
+  "version": "12.16.0",
+  "tag": "v12.16.0",
+  "studio_version": "12.16.0",
+  "bench_version": "5.11.0",
+  "os_version": "6.1.0",
+  "gemmaturbo_os_version": "6.1.0",
+  "bootc_image": "ghcr.io/slim420365/gemmaturbo-os:v6.1.0",
+  "notes": "Gemma Suite v12.16.0 (Studio v12.16.0 + Bench v5.11.0) + GemmaTurbo OS v6.1.0 (Dual-Screen Brightness & Audio Companion Edition): Adds dedicated Top Screen (DSI-2 / ae96000.dsi.0), Bottom Screen (DSI-1 / ae94000.dsi.0), and Dual Screen (Match Both) brightness sliders plus PipeWire Master Volume & Mute controls in both the Bottom Screen Companion (2-tab Deck | Display & Audio UI, zero-clipping 443x386 layout) and Steam Game Mode Decky QAM plugin, backed by zero-latency udev backlight permissions.",
   "assets": {
-    "gemma-studio-v12.5.0.zip": {
-      "size": 4758274,
-      "sha256": "0208bd48ee36952af08baa6c30655d3e97126e1768ae2809beee8ff2a8eb1406"
+    "gemma-studio-v12.16.0.zip": {
+      "size": 4785807,
+      "sha256": "cbe3aaa3768967b2211718802b431de43306c4c1d716b7c9e62a391ac6b1a97b"
     },
-    "gemma-bench-v5.1.1.zip": {
-      "size": 336240,
-      "sha256": "dfe9fe546e2bc0976040cadef0d7e50d8ad797c5d149acff49cef4b36cec3d26"
+    "gemma-bench-v5.11.0.zip": {
+      "size": 358880,
+      "sha256": "9bbb00bd86eb2727e427de5186c1048e19359edd89ed0315e36a1e8072bc5199"
     },
-    "gemmaturbo-os-v5.1.0-arm64.zip": {
-      "size": 7304400,
-      "sha256": "6fadf9b1068ed507b5dea278d33c7691f3d259723fe759fe9e50615fe4b87f60"
+    "gemmaturbo-os-v6.1.0-arm64.zip": {
+      "size": 7394015,
+      "sha256": "d12e26aace5e7a541429e299f30cb5e0c35dfc93733a5ceb5b1ba2470b58f455"
     },
-    "gemma-node-overlay-v12.5.0.tar.gz": {
-      "size": 2849574,
-      "sha256": "7921081e5e844bfb1109fa64730dba47b355d3939c9a4d120025b3bc4c5cd708"
+    "gemma-node-overlay-v12.16.0.tar.gz": {
+      "size": 2849911,
+      "sha256": "d454f20c70828748e4d559af18313f07f17d79c07a8979836ed444112215cf30"
     }
   }
 }

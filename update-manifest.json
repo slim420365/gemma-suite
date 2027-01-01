@@ -1,13 +1,17 @@
 {
-  "version": "12.5.0",
-  "bench_version": "5.1.1",
-  "os_version": "5.1.0",
-  "tag": "v12.5.0",
-  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.5.0",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.5.0/gemma-studio-v12.5.0.zip",
-  "asset_name": "gemma-studio-v12.5.0.zip",
-  "sha256": "0208bd48ee36952af08baa6c30655d3e97126e1768ae2809beee8ff2a8eb1406",
-  "size": 4758274,
-  "size_bytes": 4758274,
-  "notes": "Gemma Suite v12.5.0 (Studio v12.5.0 + Bench v5.1.1) + GemmaTurbo OS v5.1.0 (AYN Thor Native bootc Edition): Rolls every verified desktop and handheld fix into one unified release \u2014 true independent native GTK/WebKitGTK desktop app for Gemma Studio on Linux (zero Chrome/Firefox fallback, auto-configured system-site-packages + pywebview + StartupNotify=false + full gemma_core sync), omnipresent Thor Bottom AI Deck on DSI-1 across both Game Mode and Desktop Mode at boot, working Adreno 740 Vulkan atomic toggle and passwordless armada-power profile switching, full First-Boot & Upgrade Setup Wizard with custom Linux username/password + wheel root privileges, Tailscale Mesh pairing, starter Gemma model pull, and fixed Containerfile Decky baker."
+  "version": "12.16.0",
+  "studio_version": "12.16.0",
+  "bench_version": "5.11.0",
+  "os_version": "6.1.0",
+  "tag": "v12.16.0",
+  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.16.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.16.0/gemma-studio-v12.16.0.zip",
+  "bench_download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.16.0/gemma-bench-v5.11.0.zip",
+  "asset_name": "gemma-studio-v12.16.0.zip",
+  "bench_asset_name": "gemma-bench-v5.11.0.zip",
+  "sha256": "cbe3aaa3768967b2211718802b431de43306c4c1d716b7c9e62a391ac6b1a97b",
+  "bench_sha256": "9bbb00bd86eb2727e427de5186c1048e19359edd89ed0315e36a1e8072bc5199",
+  "size": 4785807,
+  "size_bytes": 4785807,
+  "notes": "Gemma Suite v12.16.0 (Studio v12.16.0 + Bench v5.11.0) + GemmaTurbo OS v6.1.0 (Dual-Screen Brightness & Audio Companion Edition): Adds dedicated Top Screen (DSI-2 / ae96000.dsi.0), Bottom Screen (DSI-1 / ae94000.dsi.0), and Dual Screen (Match Both) brightness sliders plus PipeWire Master Volume & Mute controls in both the Bottom Screen Companion (2-tab Deck | Display & Audio UI, zero-clipping 443x386 layout) and Steam Game Mode Decky QAM plugin, backed by zero-latency udev backlight permissions."
 }
