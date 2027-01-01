@@ -1,28 +1,22 @@
 {
-  "version": "12.17.0",
-  "tag": "v12.17.0",
-  "studio_version": "12.17.0",
-  "bench_version": "5.12.0",
-  "os_version": "6.2.0",
-  "gemmaturbo_os_version": "6.2.0",
-  "bootc_image": "ghcr.io/slim420365/gemmaturbo-os:v6.2.0",
-  "notes": "Gemma Suite v12.17.0 (Studio v12.17.0 + Bench v5.12.0) + GemmaTurbo OS v6.2.0: Fixes CI Gate 1 __pycache__ pollution so all 4 Pre-Flight CI Gates pass cleanly, adds open-source Fyra Labs Terra repo support (terra-gamescope & steam-notif-daemon), and supports direct Thor firmware overlay merging (Wi-Fi 7 WCN7850, BT 5.3, Adreno 740, QCS8550 ADSP/CDSP, AYN-Thor audio topology & ALSA UCM2) into the ARM64 bootc image.",
-  "assets": {
-    "gemma-studio-v12.17.0.zip": {
-      "size": 4785777,
-      "sha256": "3c53a1034ae4742ba0a7c6f89640ae04e6e897b619a52e8c188513ce4e469ce2"
+  "version": "12.19.0",
+  "tag": "v12.19.0",
+  "studio_version": "12.19.0",
+  "bench_version": "5.14.0",
+  "os_version": "6.4.0",
+  "gemmaturbo_os_version": "6.4.0",
+  "bootc_image": "ghcr.io/slim420365/gemmaturbo-os:v6.4.0",
+  "notes": "Gemma Suite v12.19.0 (Studio v12.19.0 + Bench v5.14.0) + GemmaTurbo OS v6.4.0: Deep RAM optimization (tuned Linux VM cache pressure, Baloo indexer off, Ollama Q8_0 KV cache + Flash Attention + single-model cap, and Bottom Deck zero-churn polling) plus an omnipresent Mode-Aware Turbo RAM Boost button in the Bottom Deck, Gemma Studio top bar, Steam Game Mode Decky Quick Access Menu, and programmable AYN button.",
+  "assets": [
+    {
+      "name": "gemma-studio-v12.19.0.zip",
+      "sha256": "6a4916987e8cad9230ad6a1fb0f0e8587691826233ff18fd27ed8d4998884d66",
+      "size": 4787135
     },
-    "gemma-bench-v5.12.0.zip": {
-      "size": 358865,
-      "sha256": "5a6de106ae4786c41468cff2ac11a7f9b96f7d5af957183d5195678191070ff7"
-    },
-    "gemmaturbo-os-v6.2.0-arm64.zip": {
-      "size": 7394532,
-      "sha256": "08e75abb87c557e589176e0465cef11a1bd969650f8fac528783e239b4ecaf14"
-    },
-    "gemma-node-overlay-v12.17.0.tar.gz": {
-      "size": 2849820,
-      "sha256": "51bd150a91e89c2bd47d1b5bae04858c1785b9ab05692c3ba22ff1868e1ece29"
+    {
+      "name": "gemma-bench-v5.14.0.zip",
+      "sha256": "4160763a42fe3d854a4ba2100bb9e45d99692ea47cb820ad45ceb2f77fb05ac3",
+      "size": 358842
     }
-  }
+  ]
 }
