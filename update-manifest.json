@@ -1,13 +1,13 @@
 {
-  "version": "12.4.1",
+  "version": "12.5.0",
   "bench_version": "5.1.1",
-  "os_version": "5.0.0",
-  "tag": "v12.4.1",
-  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.4.1",
-  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.4.1/gemma-studio-v12.4.1.zip",
-  "asset_name": "gemma-studio-v12.4.1.zip",
-  "sha256": "99dbd5b4a28f20bc4966a4e7f4b8cdac1061b039bf8acc3d85d14392706b940c",
-  "size": 4758277,
-  "size_bytes": 4758277,
-  "notes": "Gemma Suite v12.4.1 (Bench v5.1.1) + GemmaTurbo OS v5.0.0 (AYN Thor Native bootc Edition): Adds full derived bootc OS layer (Containerfile FROM ghcr.io/armada-os/armada:beta + native ARM64 GHCR workflow), native PySide6 QtWebEngine dual-screen Gemma Studio (zero Firefox, 100% shared Desktop + Game Mode Setup Wizard), Thor Bottom AI Deck on DSI-1 via armada-run-bottom, native Decky QAM plugin (GemmaTurbo Control), 8-zone joystick RGB AI sync, Clamshell Accelerator Guard, Adreno 740 Vulkan toggle, Activity/Notifications drawer gamepad fix, Fedora Flatpak Chrome --app= standalone window fix, Updater spinning cursor fix, and permanent removal of Gemma-Active-Theme."
+  "os_version": "5.1.0",
+  "tag": "v12.5.0",
+  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.5.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.5.0/gemma-studio-v12.5.0.zip",
+  "asset_name": "gemma-studio-v12.5.0.zip",
+  "sha256": "0208bd48ee36952af08baa6c30655d3e97126e1768ae2809beee8ff2a8eb1406",
+  "size": 4758274,
+  "size_bytes": 4758274,
+  "notes": "Gemma Suite v12.5.0 (Studio v12.5.0 + Bench v5.1.1) + GemmaTurbo OS v5.1.0 (AYN Thor Native bootc Edition): Rolls every verified desktop and handheld fix into one unified release \u2014 true independent native GTK/WebKitGTK desktop app for Gemma Studio on Linux (zero Chrome/Firefox fallback, auto-configured system-site-packages + pywebview + StartupNotify=false + full gemma_core sync), omnipresent Thor Bottom AI Deck on DSI-1 across both Game Mode and Desktop Mode at boot, working Adreno 740 Vulkan atomic toggle and passwordless armada-power profile switching, full First-Boot & Upgrade Setup Wizard with custom Linux username/password + wheel root privileges, Tailscale Mesh pairing, starter Gemma model pull, and fixed Containerfile Decky baker."
 }
