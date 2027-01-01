@@ -1,7 +1,12 @@
-# Gemma Suite v12.19.2
+# Gemma Suite v12.4.0
 
-- **Gemma Studio**: `v12.19.2`
-- **Gemma Bench**: `v5.14.2`
-- **GemmaTurbo OS**: `v6.4.2` (`ghcr.io/slim420365/gemmaturbo-os:v6.4.2`)
+Local-first AI studio, benchmarking suite, and multi-device mesh workspace powered by Gemma & Gemini.
 
-Gemma Suite v12.19.2 (Studio v12.19.2 + Bench v5.14.2) + GemmaTurbo OS v6.4.2: Ships all 8 Phase 0 AYN Thor hardware bug fixes — independent Thor-only Qualcomm ABL /boot/efi/KERNEL boot sync hook (qcs8550-ayn-thor.dtb), Top-Screen scrollable First-Boot Setup Wizard with clean deferred UID 1000 rename, Wayland 'W' taskbar icon elimination, two-way Bottom Deck <-> KDE powerprofilesctl sync, legacy plugin/shortcut scrubbing, deduplicated Gemma Studio launcher with unified OS+Studio+Flatpak+Steam System Updater, fixed Decky v3.3.1 'GemmaTurbo Control' plugin export, and duplicate python3-pyqt6 removal.
+## Included in Release `v12.4.0`
+- **Gemma Studio `v12.4.0`** (`gemma-studio-v12.4.0.zip`) — Full local + cloud AI studio with synced `mesh-node/` overlay.
+- **Gemma Bench `v5.1.1`** (`gemma-bench-v5.1.1.zip`) — Local model benchmarking & evaluation toolkit.
+- **Complete Manual** (`Gemma-Suite-v12.4.0-Complete-Manual.pdf`)
+
+## Highlights in `v12.4.0`
+- Synced `mesh-node/` parity with **GemmaTurbo OS `v4.4.0`** (GemmaTurbo System UI `v1.5.1`, Clean Console Home `v1.5.0`, and custom 1080p 60fps VP9+Opus Boot & Close animations).
+- Automated Ollama ARM64 bootstrap, unified `.venv` health verification, and built-in redacted diagnostic reporting (`Ctrl+Shift+B`).
