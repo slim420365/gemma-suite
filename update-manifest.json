@@ -1,0 +1,17 @@
+{
+  "version": "12.17.0",
+  "studio_version": "12.17.0",
+  "bench_version": "5.12.0",
+  "os_version": "6.2.0",
+  "tag": "v12.17.0",
+  "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.17.0",
+  "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.17.0/gemma-studio-v12.17.0.zip",
+  "bench_download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.17.0/gemma-bench-v5.12.0.zip",
+  "asset_name": "gemma-studio-v12.17.0.zip",
+  "bench_asset_name": "gemma-bench-v5.12.0.zip",
+  "sha256": "3c53a1034ae4742ba0a7c6f89640ae04e6e897b619a52e8c188513ce4e469ce2",
+  "bench_sha256": "5a6de106ae4786c41468cff2ac11a7f9b96f7d5af957183d5195678191070ff7",
+  "size": 4785777,
+  "size_bytes": 4785777,
+  "notes": "Gemma Suite v12.17.0 (Studio v12.17.0 + Bench v5.12.0) + GemmaTurbo OS v6.2.0: Fixes CI Gate 1 __pycache__ pollution so all 4 Pre-Flight CI Gates pass cleanly, adds open-source Fyra Labs Terra repo support (terra-gamescope & steam-notif-daemon), and supports direct Thor firmware overlay merging (Wi-Fi 7 WCN7850, BT 5.3, Adreno 740, QCS8550 ADSP/CDSP, AYN-Thor audio topology & ALSA UCM2) into the ARM64 bootc image."
+}

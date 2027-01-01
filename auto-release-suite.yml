@@ -1,0 +1,45 @@
+name: Gemma Suite Auto-Release Pipeline (Single-Source Manifest)
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-release:
+    name: Verify Single-Source Manifest & Publish GitHub Release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify suite-versions.json, manifests & hygiene
+        id: meta
+        run: |
+          python3 - << 'EOF'
+          import json, os, pathlib
+          sv = json.loads(pathlib.Path("suite-versions.json").read_text(encoding="utf-8"))
+          rel = json.loads(pathlib.Path("gemma-suite-release.json").read_text(encoding="utf-8"))
+          upd = json.loads(pathlib.Path("update-manifest.json").read_text(encoding="utf-8"))
+          assert sv["suite_version"] == rel["version"] == upd["version"], "Manifest version mismatch!"
+          for bad in ("Owner-Playbook", "Blueprint", "Counterpart", "__pycache__"):
+              hits = [str(p) for p in pathlib.Path(".").rglob(f"*{bad}*") if ".git" not in p.parts]
+              assert not hits, f"Forbidden file in public repo: {hits}"
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"tag={sv['tag']}\n")
+              fh.write(f"title=Gemma Suite {sv['tag']} (Studio v{sv['studio_version']} · Bench v{sv['bench_version']})\n")
+              fh.write(f"notes={sv['notes']}\n")
+          print(f"[PASS] Verified single-source manifest for {sv['tag']}")
+          EOF
+
+      - name: Create or update GitHub Release from suite-versions.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          TITLE: ${{ steps.meta.outputs.title }}
+          NOTES: ${{ steps.meta.outputs.notes }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1             && gh release edit "$TAG" --title "$TITLE" --notes "$NOTES"             || gh release create "$TAG" --title "$TITLE" --notes "$NOTES"                  suite-versions.json gemma-suite-release.json update-manifest.json

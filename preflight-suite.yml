@@ -1,0 +1,24 @@
+name: Gemma Suite Pre-Flight CI Gate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify manifests & public boundary hygiene
+        run: |
+          python3 - << 'EOF'
+          import json, pathlib
+          rel = json.loads(pathlib.Path("gemma-suite-release.json").read_text(encoding="utf-8"))
+          upd = json.loads(pathlib.Path("update-manifest.json").read_text(encoding="utf-8"))
+          assert rel["version"] == upd["version"], "Release vs update-manifest version mismatch"
+          for bad in ("Owner-Playbook", "Blueprint", "Counterpart", "__pycache__"):
+              hits = [str(p) for p in pathlib.Path(".").rglob(f"*{bad}*") if ".git" not in p.parts]
+              assert not hits, f"Forbidden file in public repo: {hits}"
+          print(f"[PASS] Gemma Suite v{rel['version']} manifests & hygiene verified.")
+          EOF
