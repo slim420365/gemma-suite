@@ -2,7 +2,7 @@
   "version": "12.19.3",
   "studio_version": "12.19.3",
   "bench_version": "5.14.3",
-  "os_version": "6.4.3",
+  "os_version": "6.4.5",
   "tag": "v12.19.3",
   "release_url": "https://github.com/slim420365/gemma-suite/releases/tag/v12.19.3",
   "download_url": "https://github.com/slim420365/gemma-suite/releases/download/v12.19.3/gemma-studio-v12.19.3.zip",
@@ -13,5 +13,5 @@
   "bench_sha256": "886ca42e3864b518a59bea1157b8a54e2906099633df9365a2bdcdeb7d92d306",
   "size": 4786963,
   "size_bytes": 4786963,
-  "notes": "Gemma Suite v12.19.3 (Studio v12.19.3 + Bench v5.14.3) + GemmaTurbo OS v6.4.3: Ships all 8 Phase 0 AYN Thor hardware bug fixes \u2014 independent Thor-only Qualcomm ABL /boot/efi/KERNEL boot sync hook (qcs8550-ayn-thor.dtb), Top-Screen scrollable First-Boot Setup Wizard with clean deferred UID 1000 rename, Wayland 'W' taskbar icon elimination, two-way Bottom Deck <-> KDE powerprofilesctl sync, legacy plugin/shortcut scrubbing, deduplicated Gemma Studio launcher with unified OS+Studio+Flatpak+Steam System Updater, fixed Decky v3.3.1 'GemmaTurbo Control' plugin export, and duplicate python3-pyqt6 removal."
+  "notes": "Gemma Suite v12.19.3 (Studio v12.19.3 + Bench v5.14.3) + GemmaTurbo OS v6.4.5: Adds OpenABL v1.2 flashable microSD Live/Installer image builder (GitHub Actions) and safe internal Linux UFS partition + OpenABL ESP reflasher preserving Android dual-boot; ships first-boot SDDM auto-login into the custom user/password Setup Wizard + qt6-qtvirtualkeyboard, built-in Bottom-Screen Keyboard tab on DSI-1 via uinput socket (never covers top screen), fixed 1240x1088 Bottom Deck proportions, smooth progressive left-stick mouse curve, and QCS8550 touch firmware/udev rules."
 }

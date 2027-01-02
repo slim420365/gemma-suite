@@ -1,20 +1,7 @@
 # Gemma Suite v12.19.3
 
-Local-first AI workstation and benchmarking suite built for **Gemma** models (via Ollama) and **Gemini** APIs, paired with **GemmaTurbo OS** for ARM64 handhelds.
+- **Gemma Studio**: `v12.19.3`
+- **Gemma Bench**: `v5.14.3`
+- **GemmaTurbo OS**: `v6.4.5` (`ghcr.io/slim420365/gemmaturbo-os:v6.4.5`)
 
-## Current Release (v12.19.3)
-| Component | Version | Artifact |
-|---|---|---|
-| **Gemma Studio** | v12.19.3 | `gemma-studio-v12.19.3.zip` |
-| **Gemma Bench** | v5.14.3 | `gemma-bench-v5.14.3.zip` |
-| **GemmaTurbo OS** | v6.4.3 | [slim420365/gemmaturbo-os](https://github.com/slim420365/gemmaturbo-os) (`ghcr.io/slim420365/gemmaturbo-os:v6.4.3`) |
-| **Complete Manual** | v12.19.3 | `Gemma-Suite-v12.19.3-Complete-Manual.pdf` |
-
-## Highlights
-- **Gemma Studio**: Unified local Ollama + Gemini workspace with voice I/O, document/PDF tools, LAN/Tailscale mesh node support, and built-in desktop updater.
-- **Gemma Bench**: Repeatable local LLM throughput, latency, and quality benchmarking suite.
-- **Mesh Nodes**: One-click Linux, macOS, Termux, and ARM64 node launchers under `mesh-node/`.
-
-## Quick Install
-- **Linux**: `./Install-Gemma-Studio.sh`
-- **macOS**: Double-click `Install-Gemma-Studio-macOS.command`
+Gemma Suite v12.19.3 (Studio v12.19.3 + Bench v5.14.3) + GemmaTurbo OS v6.4.5: Ships all 8 Phase 0 AYN Thor hardware bug fixes — independent Thor-only Qualcomm ABL /boot/efi/KERNEL boot sync hook (qcs8550-ayn-thor.dtb), Top-Screen scrollable First-Boot Setup Wizard with clean deferred UID 1000 rename, Wayland 'W' taskbar icon elimination, two-way Bottom Deck <-> KDE powerprofilesctl sync, legacy plugin/shortcut scrubbing, deduplicated Gemma Studio launcher with unified OS+Studio+Flatpak+Steam System Updater, fixed Decky v3.3.1 'GemmaTurbo Control' plugin export, and duplicate python3-pyqt6 removal.
